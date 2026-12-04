@@ -2,207 +2,21 @@
   "schemaVersion": 2,
   "stocks": [
     {
-      "id": "NOW",
-      "rank": 1,
-      "symbol": "NOW",
-      "name": "ServiceNow, Inc.",
-      "market": "US",
-      "currentPrice": 87.75,
-      "changePercent": -2.54,
-      "buyZoneTop": 89.51,
-      "buyZoneBottom": 86.0,
-      "targetPrice": 96.53,
-      "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "RSI 과매도(강력) + 볼린저밴드 하단 근접 + MACD 상승신호 + 거래량 폭발(1.6배) + 스토캐스틱 과매도 + 고성장주 + 저평가(PER)",
-      "score": 140,
-      "rsi": 25.61,
-      "history": [
-        {
-          "time": "11-05",
-          "price": 102.36,
-          "bb_upper": 176.89,
-          "bb_lower": 94.96
-        },
-        {
-          "time": "11-06",
-          "price": 101.97,
-          "bb_upper": 177.57,
-          "bb_lower": 90.39
-        },
-        {
-          "time": "11-09",
-          "price": 102.76,
-          "bb_upper": 177.73,
-          "bb_lower": 86.47
-        },
-        {
-          "time": "11-10",
-          "price": 99.61,
-          "bb_upper": 177.9,
-          "bb_lower": 82.41
-        },
-        {
-          "time": "11-11",
-          "price": 102.76,
-          "bb_upper": 177.31,
-          "bb_lower": 79.28
-        },
-        {
-          "time": "11-12",
-          "price": 100.66,
-          "bb_upper": 175.42,
-          "bb_lower": 76.37
-        },
-        {
-          "time": "11-13",
-          "price": 102.25,
-          "bb_upper": 173.9,
-          "bb_lower": 73.92
-        },
-        {
-          "time": "11-16",
-          "price": 99.37,
-          "bb_upper": 171.68,
-          "bb_lower": 71.54
-        },
-        {
-          "time": "11-17",
-          "price": 92.9,
-          "bb_upper": 168.6,
-          "bb_lower": 68.96
-        },
-        {
-          "time": "11-18",
-          "price": 90.59,
-          "bb_upper": 164.23,
-          "bb_lower": 67.07
-        },
-        {
-          "time": "11-19",
-          "price": 88.87,
-          "bb_upper": 158.1,
-          "bb_lower": 66.39
-        },
-        {
-          "time": "11-20",
-          "price": 87.61,
-          "bb_upper": 150.12,
-          "bb_lower": 67.24
-        },
-        {
-          "time": "11-23",
-          "price": 91.72,
-          "bb_upper": 140.22,
-          "bb_lower": 70.49
-        },
-        {
-          "time": "11-24",
-          "price": 91.74,
-          "bb_upper": 128.63,
-          "bb_lower": 75.78
-        },
-        {
-          "time": "11-25",
-          "price": 92.16,
-          "bb_upper": 113.47,
-          "bb_lower": 85.14
-        },
-        {
-          "time": "11-27",
-          "price": 92.8,
-          "bb_upper": 112.02,
-          "bb_lower": 84.9
-        },
-        {
-          "time": "11-30",
-          "price": 90.68,
-          "bb_upper": 111.35,
-          "bb_lower": 84.13
-        },
-        {
-          "time": "12-01",
-          "price": 90.58,
-          "bb_upper": 110.35,
-          "bb_lower": 83.59
-        },
-        {
-          "time": "12-02",
-          "price": 90.04,
-          "bb_upper": 108.42,
-          "bb_lower": 83.6
-        },
-        {
-          "time": "12-03",
-          "price": 87.75,
-          "bb_upper": 106.33,
-          "bb_lower": 83.59
-        }
-      ],
-      "news": [
-        {
-          "title": "ServiceNow (NOW) Stock Dips While Market Gains: Key Facts - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0xzYWxaODZDTHVTMG9PVTVuRllneWNoT0JVMEFXbktQeS1XN25BckJ3Z016dEk3X0xPdVZ2b1BCWjFjY1pqc0RsSmp3ZUNwdVdRVHVTVVJKU1RfTjFlVEc2eWZEMUlqamludG9KX1czeWdWMFNDcENGdGVDSGlMVDlhdGFJSThOOVZBVGxvOVI0LXMwSzV6SG9SRkE?oc=5",
-          "sentiment": "positive",
-          "publisher": "Yahoo Finance"
-        },
-        {
-          "title": "Is Nvidia Stock a Buy Right Now? - Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DR2dzUDdmZFNLbG82aFMzd1Fwcjd3eFFxNTdSdmJySEtYRHhUXzZOczVoajZmOFBRa0lKZVJsendZUklQelFreFlkVzZGckw4Nlh2LXF5SVhlTFg1WHNuV1lUQnd2TzRxZXFOQg?oc=5",
-          "sentiment": "positive",
-          "publisher": "Nasdaq"
-        },
-        {
-          "title": "Disney Finally Has Momentum. The Case to Buy the Stock Now. - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZzlmZ2tMT012dGhWZjc1VDAtU2ExMjNtVU1hZmlWLXpBUlRoajF2amRsRVZjUXZkNnBRSEVhMUR6aGxrNGN5NVZVRVlVZ2VtbEZyMGd1aDN2U1oyUXcxVkttU3phRHNkVUd5eWNfeUlGNEk3X19tVnlqWkZDOU9FS282cUtTZw?oc=5",
-          "sentiment": "positive",
-          "publisher": "Barron's"
-        }
-      ],
-      "financials": {
-        "op_margin": 0.12753999,
-        "rev_growth": 0.205,
-        "per": 18.294512
-      },
-      "sector": "Technology",
-      "rvol": 1.62,
-      "scoreInputs": {
-        "bbLower": 83.59144925654086,
-        "ma60": 123.08516693115234,
-        "ma120": 118.91408354441324,
-        "macd": -8.955194337489587,
-        "signal": -9.903367469418637,
-        "stochK": 19.947016633899008
-      },
-      "quoteAsOf": "2026-12-03",
-      "timezone": "America/New_York",
-      "priceBasis": "unadjusted_close",
-      "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-03T23:17:03+00:00",
-      "scoreAsOf": "2026-12-03T23:17:03+00:00",
-      "recommendationId": "US:NOW:2026-12-03T23:17:03+00:00"
-    },
-    {
       "id": "MDT",
-      "rank": 2,
+      "rank": 1,
       "symbol": "MDT",
       "name": "Medtronic plc.",
       "market": "US",
-      "currentPrice": 92.97,
-      "changePercent": -1.68,
-      "buyZoneTop": 94.83,
-      "buyZoneBottom": 91.11,
-      "targetPrice": 102.27,
+      "currentPrice": 94.06,
+      "changePercent": 1.17,
+      "buyZoneTop": 95.94,
+      "buyZoneBottom": 92.18,
+      "targetPrice": 103.47,
       "targetMethod": "reference_close_plus_10_percent",
       "aiReason": "RSI 과매도(강력) + 볼린저밴드 하단 근접 + 60일선 지지 + 스토캐스틱 과매도 + 장기 상승 추세 + 이익률 우수 + 저평가(PER)",
       "score": 135,
-      "rsi": 25.34,
+      "rsi": 21.58,
       "history": [
-        {
-          "time": "11-05",
-          "price": 104.84,
-          "bb_upper": 103.64,
-          "bb_lower": 87.9
-        },
         {
           "time": "11-06",
           "price": 101.8,
@@ -316,6 +130,12 @@
           "price": 92.97,
           "bb_upper": 106.74,
           "bb_lower": 91.93
+        },
+        {
+          "time": "12-04",
+          "price": 94.06,
+          "bb_upper": 106.08,
+          "bb_lower": 91.51
         }
       ],
       "news": [
@@ -326,603 +146,597 @@
           "publisher": "Yahoo Finance"
         },
         {
-          "title": "Medtronic PLC stock underperforms Thursday when compared to competitors - MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRENCbkI4bG1RdVR3TExqZGRZSTdCeE8wekhnNXNtcjBubVAtN21LUktNa29xVXVSdEk0QklNZHpFMkF6b1pGSkY1WWlldFhtT2gzc3ZEalpscU0zNHlPdjQ4cHpvZllKdGU5dTFfYVQwQk1kakZIRzltd0o5emFGTGVIY21BWkJJMGpiWElkMDRiQ2k2RGlrR0FoUnROSmIzajBLWFA5TkRQUzR1UWJkWVFBS21DN1BfbEx0clRvZHZDZWRJQ3FCZDFUeG5aa2hCbzV0S2NuSm83U0l5ZUVETGJ3SQ?oc=5",
-          "sentiment": "neutral",
+          "title": "Medtronic PLC stock underperforms Friday when compared to competitors despite daily gains - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTExyN21yXy1BVENmWHl1YjhCbjQwdEtKWmNLck52UzJIY2xMM0c3Xy1BTGxGR0ozYkliYUhpWUdRYlA5QmljLU5XOXh6RElyNloxNWhzNDVfRmNoU2pBVjlXZkVuOU55cUtBT2VOOUpQMGNpaHFiem9pSUpiblF5bTNCTTRCdGFYSVBoVUlKSjBLMkdMc2V2ZWRybDRsSm9jaUhfRTNFMlJERFVJcERYRHdkbXhkVlJweE9BRHc5VmhObEs0VEZFT0FfcG9Ha3BxMHFhWTZpTjM3dXdDbzhyLTUyVXZXMWo5cl9RZDhhM0RJelhYZkZCdmJZYw?oc=5",
+          "sentiment": "positive",
           "publisher": "MarketWatch"
         },
         {
-          "title": "Is Medtronic Worth Buying as Growth Improves but Margin Risks Linger? - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ0UyM2RzQXktQ3owWkYwQi01ZUx5RWVzZmUyX2ZvemNSNmMxQ1R3S3VCU21keU5hTzFBbzU3WDJWby1Lc1pYVlNIaVNmaUEyUnZwSnNIYjZfRWdfZGNac0E0YjRKdmR4NXhhUkpqT1BlM3FWazdzUTN4TmE5QUpiNTM0VVF0MXk2aktRd2Z0Y2w4TUNTRVItVGNZVUlJZWh3b3FMTE5XLTgwcGVTQV9mNHZjTXpaTjc3S01EbmluZjVRQQ?oc=5",
-          "sentiment": "positive",
-          "publisher": "TradingView"
+          "title": "Did FDA Approval Just Shift Medtronic (MDT) Stock Investment Narrative? - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYkdtWVhpVmVYaWM3bTRFN3RadjZ4NWppTlllMlpfOE4yeHJ6V2tlelhDY3lGQXJGOEJ4VnNJRE92Q3pHdGctRDBlbEt2OVk2cjFEOXhiZEFZUUE1QTI1QlZKN1FrNEx4Vk4ydktQWnBLOXNBRXU5Z2dvQ2VNWER3am13elpUOWpiRVBWODhCaG14djVPSkpTc0dSdnIxMFpSVGNCWVQ2aDMtNDJ0ZWRKWjBLUFc1Wk8yb3JwUEdJSXRXR3dpT1HSAcsBQVVfeXFMT1JiYzhtdXY2YVZCNzFydFRUZ0JrRGZVN3F1alFQY3M0OTFQZlhPT01wZjJDUU1NRmpCdTg5azZRZkt6SzdTSGJyVVQ2Zkl0ejlHU0xkM0htTXA2aU9nekhfNVV1TUR5TjNwMmFBbTJRaFlNVXBULVEtVjdDVGlRVmRRU2pBQlN4SUo5VjAxcDY1c2lOSG83OURKdEMzTWpZMlk0YmUzQlBTRnBtQTlaQXRuTVFablVhTDZ4UWxGMXNIOXdFZlVuUnViU2M?oc=5",
+          "sentiment": "neutral",
+          "publisher": "Simply Wall St"
         }
       ],
       "financials": {
-        "op_margin": 0.20047002,
+        "op_margin": 0.19423,
         "rev_growth": 0.045,
-        "per": 14.739339
+        "per": 14.912146
       },
       "sector": "Healthcare",
-      "rvol": 1.04,
+      "rvol": 0.85,
       "scoreInputs": {
-        "bbLower": 91.92509864267015,
-        "ma60": 94.63083305358887,
-        "ma120": 90.32216637929281,
-        "macd": -0.7910595332378278,
-        "signal": 0.38570275000772336,
-        "stochK": 7.692302989770006
+        "bbLower": 91.50563103311919,
+        "ma60": 94.67149963378907,
+        "ma120": 90.43616638183593,
+        "macd": -0.9178354039712957,
+        "signal": 0.1249951192119195,
+        "stochK": 16.426250994939412
       },
-      "quoteAsOf": "2026-12-03",
+      "quoteAsOf": "2026-12-04",
       "timezone": "America/New_York",
       "priceBasis": "unadjusted_close",
       "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-03T23:17:03+00:00",
-      "scoreAsOf": "2026-12-03T23:17:03+00:00",
-      "recommendationId": "US:MDT:2026-12-03T23:17:03+00:00"
+      "generatedAt": "2026-12-04T23:17:03+00:00",
+      "scoreAsOf": "2026-12-04T23:17:03+00:00",
+      "recommendationId": "US:MDT:2026-12-04T23:17:03+00:00"
     },
     {
-      "id": "ABT",
-      "rank": 3,
-      "symbol": "ABT",
-      "name": "Abbott Laboratories",
+      "id": "ORCL",
+      "rank": 2,
+      "symbol": "ORCL",
+      "name": "Oracle Corporation",
       "market": "US",
-      "currentPrice": 102.11,
-      "changePercent": -3.74,
-      "buyZoneTop": 104.15,
-      "buyZoneBottom": 100.07,
-      "targetPrice": 112.32,
+      "currentPrice": 97.52,
+      "changePercent": -9.44,
+      "buyZoneTop": 99.47,
+      "buyZoneBottom": 95.57,
+      "targetPrice": 107.27,
       "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 60일선 지지 + 거래량 증가 + 스토캐스틱 과매도 + 이익률 우수 + 고성장주 + 저평가(PER)",
-      "score": 125,
-      "rsi": 37.33,
+      "aiReason": "RSI 과매도(강력) + 볼린저밴드 하단 근접 + 거래량 폭발(1.9배) + 스토캐스틱 과매도 + 이익률 우수 + 고성장주 + 저평가(PER)",
+      "score": 135,
+      "rsi": 29.21,
       "history": [
         {
-          "time": "11-05",
-          "price": 113.6,
-          "bb_upper": 113.28,
-          "bb_lower": 96.71
-        },
-        {
           "time": "11-06",
-          "price": 109.93,
-          "bb_upper": 113.66,
-          "bb_lower": 97.36
+          "price": 116.1,
+          "bb_upper": 145.14,
+          "bb_lower": 113.57
         },
         {
           "time": "11-09",
-          "price": 110.51,
-          "bb_upper": 114.2,
-          "bb_lower": 97.69
+          "price": 119.79,
+          "bb_upper": 144.34,
+          "bb_lower": 112.62
         },
         {
           "time": "11-10",
-          "price": 110.46,
-          "bb_upper": 114.67,
-          "bb_lower": 98.01
+          "price": 117.98,
+          "bb_upper": 142.13,
+          "bb_lower": 112.3
         },
         {
           "time": "11-11",
-          "price": 109.29,
-          "bb_upper": 114.92,
-          "bb_lower": 98.38
+          "price": 128.38,
+          "bb_upper": 141.95,
+          "bb_lower": 112.26
         },
         {
           "time": "11-12",
-          "price": 107.25,
-          "bb_upper": 115.0,
-          "bb_lower": 98.56
+          "price": 127.11,
+          "bb_upper": 141.18,
+          "bb_lower": 112.31
         },
         {
           "time": "11-13",
-          "price": 108.52,
-          "bb_upper": 115.17,
-          "bb_lower": 98.76
+          "price": 125.35,
+          "bb_upper": 141.03,
+          "bb_lower": 112.17
         },
         {
           "time": "11-16",
-          "price": 107.45,
-          "bb_upper": 115.23,
-          "bb_lower": 99.04
+          "price": 119.09,
+          "bb_upper": 140.8,
+          "bb_lower": 111.34
         },
         {
           "time": "11-17",
-          "price": 104.71,
-          "bb_upper": 115.12,
-          "bb_lower": 99.37
+          "price": 115.0,
+          "bb_upper": 140.58,
+          "bb_lower": 109.94
         },
         {
           "time": "11-18",
-          "price": 104.48,
-          "bb_upper": 114.79,
-          "bb_lower": 100.1
+          "price": 113.89,
+          "bb_upper": 140.51,
+          "bb_lower": 108.49
         },
         {
           "time": "11-19",
-          "price": 103.87,
-          "bb_upper": 114.69,
-          "bb_lower": 100.33
+          "price": 110.57,
+          "bb_upper": 140.92,
+          "bb_lower": 106.59
         },
         {
           "time": "11-20",
-          "price": 103.0,
-          "bb_upper": 114.74,
-          "bb_lower": 100.21
+          "price": 101.19,
+          "bb_upper": 142.36,
+          "bb_lower": 102.66
         },
         {
           "time": "11-23",
-          "price": 103.32,
-          "bb_upper": 114.81,
-          "bb_lower": 99.99
+          "price": 113.68,
+          "bb_upper": 142.04,
+          "bb_lower": 101.73
         },
         {
           "time": "11-24",
-          "price": 105.39,
-          "bb_upper": 114.71,
-          "bb_lower": 100.31
+          "price": 109.5,
+          "bb_upper": 141.28,
+          "bb_lower": 100.39
         },
         {
           "time": "11-25",
-          "price": 108.0,
-          "bb_upper": 114.61,
-          "bb_lower": 100.96
+          "price": 103.88,
+          "bb_upper": 137.32,
+          "bb_lower": 100.28
         },
         {
           "time": "11-27",
-          "price": 108.07,
-          "bb_upper": 114.61,
-          "bb_lower": 101.3
+          "price": 107.13,
+          "bb_upper": 133.61,
+          "bb_lower": 100.76
         },
         {
           "time": "11-30",
-          "price": 106.23,
-          "bb_upper": 114.61,
-          "bb_lower": 101.3
+          "price": 110.44,
+          "bb_upper": 131.55,
+          "bb_lower": 100.78
         },
         {
           "time": "12-01",
-          "price": 104.85,
-          "bb_upper": 114.4,
-          "bb_lower": 100.98
+          "price": 109.23,
+          "bb_upper": 131.29,
+          "bb_lower": 100.05
         },
         {
           "time": "12-02",
-          "price": 106.08,
-          "bb_upper": 114.22,
-          "bb_lower": 100.83
+          "price": 107.19,
+          "bb_upper": 129.95,
+          "bb_lower": 99.49
         },
         {
           "time": "12-03",
-          "price": 102.11,
-          "bb_upper": 112.83,
-          "bb_lower": 100.88
+          "price": 107.69,
+          "bb_upper": 128.83,
+          "bb_lower": 99.0
+        },
+        {
+          "time": "12-04",
+          "price": 97.52,
+          "bb_upper": 129.63,
+          "bb_lower": 96.44
         }
       ],
       "news": [
         {
-          "title": "Abbott Laboratories (ABT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rc3NUVm9TY1VhT0xFLXdnZWJJSHFqb0tSTE1Qd3hQR0F1RW5fQzhIeXhQX2JWS1p5MS13MjMtay03MzlxNlU4VUVNendHWFBE?oc=5",
+          "title": "Why CoreWeave and Oracle Are Most Exposed From OpenAI Worries - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTZNanNLemQyclFaY2xJOXJCWFc5M2txYS11Z01EdzNjNWdQSG5iWFRaRWNlenFOWkVnbTl2cXRVRnUweEVmR1RickZKU041TzljWmZVRlUtX1V2NWRzM2NyeGJ1ZjFoSXBMSDVwVERFbDZfSGZNV1VqT0EySG5iM1hWUQ?oc=5",
           "sentiment": "neutral",
-          "publisher": "Yahoo! Finance Canada"
+          "publisher": "Barron's"
         },
         {
-          "title": "VOO is down 0.3% today, on ABT stock price movement - Quiver Quantitative",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQODE4M2gtaV9DRWZHZEd3VHpDSHY0MmE3V2V4VUFXY2Zhcjhvd3JpLUh0TnhkSlYtY2VnZDdjM2Iyem5kYlV4VTZnaGFUUXozNHh3bEtuMG1LbVp2aGlJMmpkYjFzX3V5QUp3NkhEejE2ZTdPWDdTRXFpWnFMVXlJMG1CLVg2eG1DZ1FiVWNCazk2QQ?oc=5",
-          "sentiment": "neutral",
-          "publisher": "Quiver Quantitative"
-        },
-        {
-          "title": "Which Dates Could Move Abbott Stock Most? - Trefis",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc01TaEdsOHpCc1NvZjBzSko0aDZIUDVrTmh1Sk8ycFdzRmE0dFJ2Q0VRVzRBa25obDAzRlhhTFVzc29mMDJVYmt1T3FXTGNOdHBSVDlQMGhqZENtS0hzQkc0d25DQi1ad3BYc3NqYWNyQmdwengwWkhwT3JQc2lZTVRRZ2d1M1Z6RGpnU1EyQ25mcnREQmhzM3hiNnJaREVpaEE?oc=5",
-          "sentiment": "neutral",
-          "publisher": "Trefis"
-        }
-      ],
-      "financials": {
-        "op_margin": 0.15648,
-        "rev_growth": 0.145,
-        "per": 17.218353
-      },
-      "sector": "Healthcare",
-      "rvol": 1.27,
-      "scoreInputs": {
-        "bbLower": 100.88262010091633,
-        "ma60": 104.0660001118978,
-        "ma120": 103.2640832901001,
-        "macd": -0.29409536145844584,
-        "signal": 0.145163749103695,
-        "stochK": 16.94912417887015
-      },
-      "quoteAsOf": "2026-12-03",
-      "timezone": "America/New_York",
-      "priceBasis": "unadjusted_close",
-      "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-03T23:17:03+00:00",
-      "scoreAsOf": "2026-12-03T23:17:03+00:00",
-      "recommendationId": "US:ABT:2026-12-03T23:17:03+00:00"
-    },
-    {
-      "id": "ADSK",
-      "rank": 4,
-      "symbol": "ADSK",
-      "name": "Autodesk, Inc.",
-      "market": "US",
-      "currentPrice": 237.1,
-      "changePercent": -3.96,
-      "buyZoneTop": 241.84,
-      "buyZoneBottom": 232.36,
-      "targetPrice": 260.81,
-      "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 60일선 지지 + 스토캐스틱 과매도 + 장기 상승 추세 + 이익률 우수 + 고성장주 + 저평가(PER)",
-      "score": 125,
-      "rsi": 36.25,
-      "history": [
-        {
-          "time": "11-05",
-          "price": 269.16,
-          "bb_upper": 268.36,
-          "bb_lower": 224.5
-        },
-        {
-          "time": "11-06",
-          "price": 261.72,
-          "bb_upper": 270.04,
-          "bb_lower": 225.45
-        },
-        {
-          "time": "11-09",
-          "price": 263.35,
-          "bb_upper": 271.52,
-          "bb_lower": 226.96
-        },
-        {
-          "time": "11-10",
-          "price": 260.11,
-          "bb_upper": 271.64,
-          "bb_lower": 229.8
-        },
-        {
-          "time": "11-11",
-          "price": 260.01,
-          "bb_upper": 271.3,
-          "bb_lower": 233.03
-        },
-        {
-          "time": "11-12",
-          "price": 259.48,
-          "bb_upper": 271.99,
-          "bb_lower": 233.77
-        },
-        {
-          "time": "11-13",
-          "price": 264.42,
-          "bb_upper": 272.85,
-          "bb_lower": 235.36
-        },
-        {
-          "time": "11-16",
-          "price": 265.53,
-          "bb_upper": 273.64,
-          "bb_lower": 237.06
-        },
-        {
-          "time": "11-17",
-          "price": 255.22,
-          "bb_upper": 273.53,
-          "bb_lower": 238.13
-        },
-        {
-          "time": "11-18",
-          "price": 253.0,
-          "bb_upper": 273.24,
-          "bb_lower": 239.24
-        },
-        {
-          "time": "11-19",
-          "price": 243.45,
-          "bb_upper": 273.6,
-          "bb_lower": 237.73
-        },
-        {
-          "time": "11-20",
-          "price": 244.48,
-          "bb_upper": 273.85,
-          "bb_lower": 236.71
-        },
-        {
-          "time": "11-23",
-          "price": 255.33,
-          "bb_upper": 273.94,
-          "bb_lower": 237.2
-        },
-        {
-          "time": "11-24",
-          "price": 255.7,
-          "bb_upper": 273.49,
-          "bb_lower": 239.01
-        },
-        {
-          "time": "11-25",
-          "price": 246.79,
-          "bb_upper": 273.06,
-          "bb_lower": 239.88
-        },
-        {
-          "time": "11-27",
-          "price": 251.88,
-          "bb_upper": 272.24,
-          "bb_lower": 241.72
-        },
-        {
-          "time": "11-30",
-          "price": 241.56,
-          "bb_upper": 273.03,
-          "bb_lower": 240.12
-        },
-        {
-          "time": "12-01",
-          "price": 247.66,
-          "bb_upper": 272.98,
-          "bb_lower": 239.15
-        },
-        {
-          "time": "12-02",
-          "price": 246.87,
-          "bb_upper": 273.13,
-          "bb_lower": 238.45
-        },
-        {
-          "time": "12-03",
-          "price": 237.1,
-          "bb_upper": 272.02,
-          "bb_lower": 236.26
-        }
-      ],
-      "news": [
-        {
-          "title": "Autodesk, Inc. (ADSK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jLVZBWGtEU1p1WjJsNFdTRUZ0SkFwSmdrZjRPaDQxTmtCSjE3R0dvbG1ENEQ1Z3VUVDFTc3E0Y3hxcm1JVE1rNHFPTzBLVDMzVVE?oc=5",
-          "sentiment": "neutral",
-          "publisher": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "What Should Autodesk Stock Holders Watch Now? - Trefis",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWHl0cWRsLU50THM3RjBzYzhCNm4zWXVTcmVucTBtZ09RV2IzVkxOWW5JQTNJQ1ZVb2tsR0M3NW1EekwxVnFXUC1ZN3hVV01zNFk1M0o1LV9XaXNJLUF3bWlSbzZYeklJd2xSeDRONjFmVzRCcERCLXNDbkkzcEpZaUIzclZUeUJ5dzhWWlhsYU1URnl2NnBsT2VDaGZCUjZLa0VpZHUyUTI?oc=5",
-          "sentiment": "neutral",
-          "publisher": "Trefis"
-        },
-        {
-          "title": "Autodesk (NASDAQ:ADSK): Strong Growth Meets a Constructive Technical Setup - ChartMill",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1NlWUthSzl3QXY5QjJ2YzlwZE9OQTlScThJd1lwOVplc3l4Q2RIM3JhUDhhWmNXbnh0NjJHcUJFbl8xUUxxdnR3eDJSd3FuNHhxbnpXLUU5ZUszUHdBT0pyUEVWOTlIN2VLWlNvNGZvajRDZ1FZanluRlZJSFBIOUg3WmVUWG5jR3E4WTNINkNWTUJUYzdES0szV1JLVm9lTUwyVHV2eDlBZFZvVjMya2JpcDFwOW93eFRJTWpqcw?oc=5",
-          "sentiment": "positive",
-          "publisher": "ChartMill"
-        }
-      ],
-      "financials": {
-        "op_margin": 0.27973,
-        "rev_growth": 0.166,
-        "per": 16.61834
-      },
-      "sector": "Technology",
-      "rvol": 1.01,
-      "scoreInputs": {
-        "bbLower": 236.2618499360338,
-        "ma60": 238.6346664428711,
-        "ma120": 231.80283317565917,
-        "macd": -1.032759920199652,
-        "signal": 1.4371587937233086,
-        "stochK": 10.817271119250565
-      },
-      "quoteAsOf": "2026-12-03",
-      "timezone": "America/New_York",
-      "priceBasis": "unadjusted_close",
-      "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-03T23:17:03+00:00",
-      "scoreAsOf": "2026-12-03T23:17:03+00:00",
-      "recommendationId": "US:ADSK:2026-12-03T23:17:03+00:00"
-    },
-    {
-      "id": "AIG",
-      "rank": 5,
-      "symbol": "AIG",
-      "name": "American International Group, I",
-      "market": "US",
-      "currentPrice": 79.56,
-      "changePercent": -2.36,
-      "buyZoneTop": 81.15,
-      "buyZoneBottom": 77.97,
-      "targetPrice": 87.52,
-      "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 60일선 지지 + 스토캐스틱 과매도 + 장기 상승 추세 + 이익률 우수 + 고성장주 + 저평가(PER)",
-      "score": 125,
-      "rsi": 36.36,
-      "history": [
-        {
-          "time": "11-05",
-          "price": 80.93,
-          "bb_upper": 83.92,
-          "bb_lower": 76.86
-        },
-        {
-          "time": "11-06",
-          "price": 77.75,
-          "bb_upper": 83.83,
-          "bb_lower": 77.02
-        },
-        {
-          "time": "11-09",
-          "price": 79.63,
-          "bb_upper": 83.7,
-          "bb_lower": 77.34
-        },
-        {
-          "time": "11-10",
-          "price": 82.32,
-          "bb_upper": 83.72,
-          "bb_lower": 77.78
-        },
-        {
-          "time": "11-11",
-          "price": 82.85,
-          "bb_upper": 83.69,
-          "bb_lower": 78.36
-        },
-        {
-          "time": "11-12",
-          "price": 82.57,
-          "bb_upper": 83.79,
-          "bb_lower": 78.6
-        },
-        {
-          "time": "11-13",
-          "price": 82.86,
-          "bb_upper": 83.99,
-          "bb_lower": 78.62
-        },
-        {
-          "time": "11-16",
-          "price": 82.75,
-          "bb_upper": 84.15,
-          "bb_lower": 78.66
-        },
-        {
-          "time": "11-17",
-          "price": 81.26,
-          "bb_upper": 84.11,
-          "bb_lower": 78.64
-        },
-        {
-          "time": "11-18",
-          "price": 80.62,
-          "bb_upper": 84.07,
-          "bb_lower": 78.57
-        },
-        {
-          "time": "11-19",
-          "price": 79.5,
-          "bb_upper": 83.88,
-          "bb_lower": 78.4
-        },
-        {
-          "time": "11-20",
-          "price": 79.68,
-          "bb_upper": 83.88,
-          "bb_lower": 78.25
-        },
-        {
-          "time": "11-23",
-          "price": 80.56,
-          "bb_upper": 83.86,
-          "bb_lower": 78.21
-        },
-        {
-          "time": "11-24",
-          "price": 81.24,
-          "bb_upper": 83.86,
-          "bb_lower": 78.38
-        },
-        {
-          "time": "11-25",
-          "price": 82.23,
-          "bb_upper": 83.96,
-          "bb_lower": 78.52
-        },
-        {
-          "time": "11-27",
-          "price": 82.55,
-          "bb_upper": 84.07,
-          "bb_lower": 78.51
-        },
-        {
-          "time": "11-30",
-          "price": 81.94,
-          "bb_upper": 84.08,
-          "bb_lower": 78.51
-        },
-        {
-          "time": "12-01",
-          "price": 80.81,
-          "bb_upper": 83.96,
-          "bb_lower": 78.47
-        },
-        {
-          "time": "12-02",
-          "price": 81.48,
-          "bb_upper": 83.99,
-          "bb_lower": 78.54
-        },
-        {
-          "time": "12-03",
-          "price": 79.56,
-          "bb_upper": 83.97,
-          "bb_lower": 78.34
-        }
-      ],
-      "news": [
-        {
-          "title": "American International Group, Inc. (AIG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9adUh4OVJYbmlSQWlVX1lvN3hURloxY3FrNEJzc2pSSW9tVUgzdFpuQTlpWDQxWWMxVFFsZ3I1WG80ek53dHFUcklpeUQ4XzNp?oc=5",
-          "sentiment": "neutral",
-          "publisher": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "American International Group (AIG) Down 0.3% Since Last Earnings Report: Can It Rebound? - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2EtUFdNOHBESmJ5VXVNaHlUNFRBVUF2MzAyTFhjYTk1NXRPV2dTMkcyTUhrbm1yRkh2UTg0OTJIaVpNNGZQMkJ6UmRRQk5uaDEzTDNXNURBVEFrRVZWN3g1RUtLOXhDbmF4VzlUWEVYZk5FdkJHMnFIMGxmMU1MSzFDWnlscTNLejg0VTYxRVVhZnhiTVpZc1hzRk9SZHduWHdvcg?oc=5",
+          "title": "Oracle (ORCL) Stock Looks Below Fair Value on Future Cash Flow - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLXpLVE54RG1BeERJZ2pmRUo2U1YtLUNEenlQa3VTWGNnN1B0bS1Lam5NRjVZYk1ub1FMQmd4cFFKMmtMcWhiNDBKUHNkcjU4SzBoTmVRZGlscHFEbnYyN055RlEzV0sxUElFdDZ0SmpVWXhYcS1SY2VlWUs4X2xVUU43MUx1QnRvd25IeG1NTmZpa25TTDV4US1B?oc=5",
           "sentiment": "neutral",
           "publisher": "Yahoo Finance"
         },
         {
-          "title": "AIG - American International Group Inc Stock Price and Quote - Finviz",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5zaGQzQlRKR1V0SldtVnFiQzBQR3E4ajZNdWp1OFBCM0djRlRiSXBPM1FWV1pxd0VwbzQ3R2IyRVhNcDVE?oc=5",
+          "title": "Larry Ellison’s Oracle Stake Has Lost $163 Billion Since June. His Pledged Shares Rose to 413 Million From 346 Million - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS3JyZEc0Ynhacndrc0hwbnlqbVhVOW5PX3RxMzROMkNuLWJiYkdxT19vOEhpd2FhV3N4WEJnNFJpNDVlNE9RRVVRVDUyRTBLdU95V0UzZ0VaQnM0RHhQMGt2ZUYxWkctczJNdFM5RDA0Rjl3eWp2YlRRWktfVkY1SXBYc01Ub3F1Qm5aZnN2RHRBWDJ1bVBKUVRnZFdsUUpVbS1tTkNyZW50SXA3dEdtWXIxdG5uQUFtVEZJSGhxZjU3R1BFbHBHZndlczIwTFR3THQ4Z3dEWnA?oc=5",
           "sentiment": "neutral",
-          "publisher": "Finviz"
+          "publisher": "TIKR.com"
         }
       ],
       "financials": {
-        "op_margin": 0.18207,
-        "rev_growth": 0.164,
-        "per": 9.08714
+        "op_margin": 0.34272,
+        "rev_growth": 0.296,
+        "per": 8.818308
       },
-      "sector": "Financial Services",
-      "rvol": 0.85,
+      "sector": "Technology",
+      "rvol": 1.85,
       "scoreInputs": {
-        "bbLower": 78.33675459149993,
-        "ma60": 78.82816696166992,
-        "ma120": 78.13666661580403,
-        "macd": 0.2682566839747551,
-        "signal": 0.4961747741599072,
-        "stochK": 8.43869360241179
+        "bbLower": 96.43745065084977,
+        "ma60": 128.72450002034506,
+        "ma120": 136.6571668624878,
+        "macd": -6.412695771013034,
+        "signal": -6.0008895808341665,
+        "stochK": 3.2477081560199905
       },
-      "quoteAsOf": "2026-12-03",
+      "quoteAsOf": "2026-12-04",
       "timezone": "America/New_York",
       "priceBasis": "unadjusted_close",
       "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-03T23:17:03+00:00",
-      "scoreAsOf": "2026-12-03T23:17:03+00:00",
-      "recommendationId": "US:AIG:2026-12-03T23:17:03+00:00"
+      "generatedAt": "2026-12-04T23:17:03+00:00",
+      "scoreAsOf": "2026-12-04T23:17:03+00:00",
+      "recommendationId": "US:ORCL:2026-12-04T23:17:03+00:00"
     },
     {
-      "id": "CVX",
-      "rank": 6,
-      "symbol": "CVX",
-      "name": "Chevron Corporation",
+      "id": "APA",
+      "rank": 3,
+      "symbol": "APA",
+      "name": "APA Corporation",
       "market": "US",
-      "currentPrice": 212.33,
-      "changePercent": -1.55,
-      "buyZoneTop": 216.58,
-      "buyZoneBottom": 208.08,
-      "targetPrice": 233.56,
+      "currentPrice": 45.36,
+      "changePercent": 0.35,
+      "buyZoneTop": 46.27,
+      "buyZoneBottom": 44.45,
+      "targetPrice": 49.9,
       "targetMethod": "reference_close_plus_10_percent",
       "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 60일선 지지 + MACD 상승신호 + 장기 상승 추세 + 이익률 우수 + 고성장주 + 저평가(PER)",
       "score": 125,
-      "rsi": 44.42,
+      "rsi": 37.31,
       "history": [
         {
-          "time": "11-05",
-          "price": 212.93,
-          "bb_upper": 237.95,
-          "bb_lower": 210.77
+          "time": "11-06",
+          "price": 44.63,
+          "bb_upper": 54.01,
+          "bb_lower": 43.62
         },
+        {
+          "time": "11-09",
+          "price": 44.55,
+          "bb_upper": 54.17,
+          "bb_lower": 43.23
+        },
+        {
+          "time": "11-10",
+          "price": 45.12,
+          "bb_upper": 54.25,
+          "bb_lower": 42.86
+        },
+        {
+          "time": "11-11",
+          "price": 46.74,
+          "bb_upper": 54.26,
+          "bb_lower": 42.79
+        },
+        {
+          "time": "11-12",
+          "price": 47.66,
+          "bb_upper": 54.26,
+          "bb_lower": 42.83
+        },
+        {
+          "time": "11-13",
+          "price": 48.44,
+          "bb_upper": 54.22,
+          "bb_lower": 42.8
+        },
+        {
+          "time": "11-16",
+          "price": 47.3,
+          "bb_upper": 54.09,
+          "bb_lower": 42.69
+        },
+        {
+          "time": "11-17",
+          "price": 46.88,
+          "bb_upper": 53.93,
+          "bb_lower": 42.55
+        },
+        {
+          "time": "11-18",
+          "price": 45.52,
+          "bb_upper": 53.81,
+          "bb_lower": 42.26
+        },
+        {
+          "time": "11-19",
+          "price": 44.62,
+          "bb_upper": 53.72,
+          "bb_lower": 41.86
+        },
+        {
+          "time": "11-20",
+          "price": 45.03,
+          "bb_upper": 53.17,
+          "bb_lower": 41.73
+        },
+        {
+          "time": "11-23",
+          "price": 44.06,
+          "bb_upper": 52.61,
+          "bb_lower": 41.52
+        },
+        {
+          "time": "11-24",
+          "price": 44.91,
+          "bb_upper": 52.11,
+          "bb_lower": 41.44
+        },
+        {
+          "time": "11-25",
+          "price": 45.48,
+          "bb_upper": 51.44,
+          "bb_lower": 41.54
+        },
+        {
+          "time": "11-27",
+          "price": 46.1,
+          "bb_upper": 50.57,
+          "bb_lower": 41.87
+        },
+        {
+          "time": "11-30",
+          "price": 46.77,
+          "bb_upper": 49.0,
+          "bb_lower": 42.84
+        },
+        {
+          "time": "12-01",
+          "price": 47.6,
+          "bb_upper": 48.73,
+          "bb_lower": 42.98
+        },
+        {
+          "time": "12-02",
+          "price": 48.02,
+          "bb_upper": 48.78,
+          "bb_lower": 42.96
+        },
+        {
+          "time": "12-03",
+          "price": 45.2,
+          "bb_upper": 48.76,
+          "bb_lower": 43.05
+        },
+        {
+          "time": "12-04",
+          "price": 45.36,
+          "bb_upper": 48.64,
+          "bb_lower": 43.36
+        }
+      ],
+      "news": [
+        {
+          "title": "APA (APA) Up 4% Since Last Earnings Report: Can It Continue? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMXh1OFJwR2NKY3hKY294U1p3MC03RXV4Z1UxN1lrOUNCUUpwaE1KLVVWQ3hNZ3NsQ3B0eVVzUEMwTHlqRTUzYzZyczU0Z3hjYkt6S1pkNFlVOUp2ZG5SVW5CT3FWMVJET2ZGSEZzUFRpSzIxZkRLUUlOOHRLNUFNaXNrdmVnaTR0aUxyTTR3?oc=5",
+          "sentiment": "neutral",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Why APA (APA) is a Top Momentum Stock for the Long-Term - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9seUFtd0ZjMjJ3N3lYMEg1Umo3OTN3OXNiellEbnVkWkJNRkhfQThjRU1VUWgwUi1MUUhzLXh6NVdZMzg3UmtDYnhqb18talZKcjdhSmlHTFVjVDRFaW5wV1AxWVA0dGc1RVpXaUtaTF9WS0Ytc1hBYk9uWG9WYUU?oc=5",
+          "sentiment": "neutral",
+          "publisher": "Nasdaq"
+        },
+        {
+          "title": "APA Corp. stock outperforms competitors on strong trading day - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ2l2ZU1RUk9faERqcHJhM1dCZUxtY1FZallBSHVnZm5IZUQ5WGs5Z1hFUDlnaWNIVTBxdkVXQmMtWEtZM1dpM0FWUjYxTmtfWFFReFNHb1YyWlF2QVE4UUhIOENtaUd0c0drcDMxOHRlRUM4QWtJd25JbFdYbi04NC1TZjA5dWxJMjcxZXp6T3NFcFhrMnVyRG9ZS0ZwZVIxM3k2UkpuazlMbGhLQjdTUlBUMUVuYUJaemxYUA?oc=5",
+          "sentiment": "neutral",
+          "publisher": "MarketWatch"
+        }
+      ],
+      "financials": {
+        "op_margin": 0.43315,
+        "rev_growth": 0.315,
+        "per": 7.8271813
+      },
+      "sector": "Energy",
+      "rvol": 1.13,
+      "scoreInputs": {
+        "bbLower": 43.361091798295554,
+        "ma60": 46.27300001780192,
+        "ma120": 41.977749999364214,
+        "macd": -0.2302206753174474,
+        "signal": -0.2536482987938248,
+        "stochK": 33.459360140530826
+      },
+      "quoteAsOf": "2026-12-04",
+      "timezone": "America/New_York",
+      "priceBasis": "unadjusted_close",
+      "analysisMethod": "rules_v1",
+      "generatedAt": "2026-12-04T23:17:03+00:00",
+      "scoreAsOf": "2026-12-04T23:17:03+00:00",
+      "recommendationId": "US:APA:2026-12-04T23:17:03+00:00"
+    },
+    {
+      "id": "COP",
+      "rank": 4,
+      "symbol": "COP",
+      "name": "ConocoPhillips",
+      "market": "US",
+      "currentPrice": 137.33,
+      "changePercent": -0.13,
+      "buyZoneTop": 140.08,
+      "buyZoneBottom": 134.58,
+      "targetPrice": 151.06,
+      "targetMethod": "reference_close_plus_10_percent",
+      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 60일선 지지 + MACD 상승신호 + 장기 상승 추세 + 이익률 우수 + 고성장주 + 저평가(PER)",
+      "score": 125,
+      "rsi": 40.24,
+      "history": [
+        {
+          "time": "11-06",
+          "price": 136.27,
+          "bb_upper": 155.35,
+          "bb_lower": 134.12
+        },
+        {
+          "time": "11-09",
+          "price": 134.47,
+          "bb_upper": 155.71,
+          "bb_lower": 133.45
+        },
+        {
+          "time": "11-10",
+          "price": 135.59,
+          "bb_upper": 156.05,
+          "bb_lower": 132.58
+        },
+        {
+          "time": "11-11",
+          "price": 137.86,
+          "bb_upper": 156.15,
+          "bb_lower": 132.03
+        },
+        {
+          "time": "11-12",
+          "price": 140.06,
+          "bb_upper": 156.16,
+          "bb_lower": 131.86
+        },
+        {
+          "time": "11-13",
+          "price": 142.28,
+          "bb_upper": 155.91,
+          "bb_lower": 131.68
+        },
+        {
+          "time": "11-16",
+          "price": 140.52,
+          "bb_upper": 155.74,
+          "bb_lower": 131.38
+        },
+        {
+          "time": "11-17",
+          "price": 139.48,
+          "bb_upper": 155.49,
+          "bb_lower": 130.98
+        },
+        {
+          "time": "11-18",
+          "price": 134.4,
+          "bb_upper": 155.48,
+          "bb_lower": 129.86
+        },
+        {
+          "time": "11-19",
+          "price": 134.99,
+          "bb_upper": 155.31,
+          "bb_lower": 128.97
+        },
+        {
+          "time": "11-20",
+          "price": 136.12,
+          "bb_upper": 154.18,
+          "bb_lower": 128.64
+        },
+        {
+          "time": "11-23",
+          "price": 132.19,
+          "bb_upper": 152.94,
+          "bb_lower": 127.95
+        },
+        {
+          "time": "11-24",
+          "price": 134.64,
+          "bb_upper": 152.01,
+          "bb_lower": 127.55
+        },
+        {
+          "time": "11-25",
+          "price": 135.02,
+          "bb_upper": 150.66,
+          "bb_lower": 127.5
+        },
+        {
+          "time": "11-27",
+          "price": 136.8,
+          "bb_upper": 148.81,
+          "bb_lower": 128.02
+        },
+        {
+          "time": "11-30",
+          "price": 138.48,
+          "bb_upper": 145.01,
+          "bb_lower": 130.28
+        },
+        {
+          "time": "12-01",
+          "price": 140.0,
+          "bb_upper": 143.39,
+          "bb_lower": 131.21
+        },
+        {
+          "time": "12-02",
+          "price": 140.68,
+          "bb_upper": 142.47,
+          "bb_lower": 131.75
+        },
+        {
+          "time": "12-03",
+          "price": 137.51,
+          "bb_upper": 142.5,
+          "bb_lower": 131.78
+        },
+        {
+          "time": "12-04",
+          "price": 137.33,
+          "bb_upper": 142.54,
+          "bb_lower": 131.93
+        }
+      ],
+      "news": [
+        {
+          "title": "ConocoPhillips Stock: Is COP Outperforming the Energy Sector? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzROdURSY0tYSzZHTElvMTJac25tbk0ydnRxMGIwQy1mdEIyVmRiTUZUM0VFWEtFUzlYcHVNMTlGdmNjTXBYWTEwdVB2UlFaaTJUbHYycVJKYndjNjdUeUUxRHZuTWlNczJ6NnBOQ3BtN2VyV3k1Y0pSeUl6Y1BmcGJXX2JaUVRRd3RLbGxxc2VKWEUtRmtPXzhQUS1Xcl9VcmVJeFFxMlRGbVNKeXBZ?oc=5",
+          "sentiment": "neutral",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "ConocoPhillips Stock Finds Familiar Support - Schaeffer's Investment Research",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONG45V3FObXVPWVlaTm0zWHBMYXB5Nl8xWVBnZjdhNHphSU8yRThnMlJFWXdpNTlmNWNIejd1Z3k2cDRxU3BFb2h6VG5qMGRWOEFDRHJxOWxXXzY4bGRsV2RtUWpUc0pOY0NSYnRtLXI5VFd5RldPVnVnQ2pHSFFyRkx1MzZDUW1BbW1LZlVqVktCdVhSSmVaQzIyclg1UnU2QS16blpfYmU?oc=5",
+          "sentiment": "neutral",
+          "publisher": "Schaeffer's Investment Research"
+        },
+        {
+          "title": "Conocophillips (COP) Gets a Buy from RBC Capital - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUjdxdTV3Y01CQjFGVUZ3b2tCZFZ0Vmw4V212RmlwYTlNWHVkRkhHVjhISzVZU0pfRW5Qcjl2UWczbWdYQ1UxcXFndEkzYm5yRlJnbDhNZFd2NTVnZ1lQMWZmR1ZxRmsyT0NKbmNmM2NYTVVtNnAwcVJCb1IxenB5S0VaQXRvRWFBc2tnakNZcU12M1VBWVpJM3ZINmJXbGs3NzNpMGxRcUkxSXFtV1RSMi0yREhjckRkLTNqd2JyWHVubHdUU2tyZ0xn?oc=5",
+          "sentiment": "positive",
+          "publisher": "The Globe and Mail"
+        }
+      ],
+      "financials": {
+        "op_margin": 0.25877002,
+        "rev_growth": 0.293,
+        "per": 12.01004
+      },
+      "sector": "Energy",
+      "rvol": 0.64,
+      "scoreInputs": {
+        "bbLower": 131.92935211505872,
+        "ma60": 137.32933286031087,
+        "ma120": 128.50124969482422,
+        "macd": -0.4850065119443059,
+        "signal": -0.6792360302954867,
+        "stochK": 47.24345451486404
+      },
+      "quoteAsOf": "2026-12-04",
+      "timezone": "America/New_York",
+      "priceBasis": "unadjusted_close",
+      "analysisMethod": "rules_v1",
+      "generatedAt": "2026-12-04T23:17:03+00:00",
+      "scoreAsOf": "2026-12-04T23:17:03+00:00",
+      "recommendationId": "US:COP:2026-12-04T23:17:03+00:00"
+    },
+    {
+      "id": "CVX",
+      "rank": 5,
+      "symbol": "CVX",
+      "name": "Chevron Corporation",
+      "market": "US",
+      "currentPrice": 212.31,
+      "changePercent": -0.01,
+      "buyZoneTop": 216.56,
+      "buyZoneBottom": 208.06,
+      "targetPrice": 233.54,
+      "targetMethod": "reference_close_plus_10_percent",
+      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 60일선 지지 + MACD 상승신호 + 장기 상승 추세 + 이익률 우수 + 고성장주 + 저평가(PER)",
+      "score": 125,
+      "rsi": 38.33,
+      "history": [
         {
           "time": "11-06",
           "price": 212.61,
@@ -1036,253 +850,73 @@
           "price": 212.33,
           "bb_upper": 219.72,
           "bb_lower": 204.58
+        },
+        {
+          "time": "12-04",
+          "price": 212.31,
+          "bb_upper": 219.68,
+          "bb_lower": 204.56
         }
       ],
       "news": [
         {
-          "title": "CVX Stock Quote Price and Forecast - CNN",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MaTZwb0FqZ3Z2ZnE0Z3JRWHBSSEp2WVE2akwyUGVQd2xQVnVkWkVaVlJNSnNXNGx0S1pNVnRtbkRnTXdPVzczMXgwSkM3bFU?oc=5",
-          "sentiment": "neutral",
-          "publisher": "CNN"
-        },
-        {
-          "title": "Here’s What Lifted Chevron Corporation (CVX) in Q3 - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSXZTUzkzSmFSR3YteS1JRmxXQ3lCTXp6a0p6ckhFUWpacTJGbklFek1PYUtmMGdwcDdZVElrcHNxd252YXVlaWYzdEh6UXdJMFVXa0xwXzZrNG5OUURrLXhHc0dOMUhhd3Z0ZnkySmpadDhFQ2lQVUhhall0RUF3aWRmbnZ4NDJMdXRqQV9mT3ZGTE5odWFOTk5IY1c0U1E?oc=5",
+          "title": "Chevron (CVX) Stock Trades At A Discount As Its 123% Run Continues - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1V1UmRiYi1NNHUyVVVNb2p3OHJoTHZBRU1QaURtbjFJc1lDV2MxTVVzNGhEZy1jUlo3VUlqRU9id2EydDhTZnl3SWZMbHZKNUV6a3NtNzdxa2Y4WUVwUHJVYTBHMG9zLWdvMjZ2M09FUUVrQ1lPQ05kX2oyVmNVUWJZZk9JbG1xUE5WZi1VbUlRNWpObUZnTnRJMmZzZ1E?oc=5",
           "sentiment": "neutral",
           "publisher": "Yahoo Finance"
         },
         {
-          "title": "Chevron (NYSE:CVX) Stock Eases as $9.9 Billion Third-Quarter Earnings Precede December 10 Dividend - Kalkine",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmJ2Z3dfQnJMRk1heUJYcDVRTERua01rN1R5N2hrRHF0VGtBOWJ6Y0pYNmlCQktNdW51c3phVWN5eE1EbmhndkhUbkJlcUNvLV9rRHFmZk1uRlAzYUwtc0FmOF95amkzQ1JUQ0FCRWNKTFVUaFRGRjI3Tm5jRlBqVTh6eF9rT25oWjUxMmNrOTIzd3VSUS1HbXE0Q3VYZEI4bmJJYk82ZVBrc2JtbF9xck02NUstcDcwUGFXeFpfcHU2VEtmYUdR?oc=5",
-          "sentiment": "neutral",
-          "publisher": "Kalkine"
+          "title": "Chevron Stock Gains 39.4% YTD: Can the Rally Continue Into 2027? - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSW52cmdnZ3JNR2VkYTR0VWV5NkhSM3VJWUZqa1RhY2prS2xoXzBnWTJ5QW9MQkVjVktqVFR4SW9Va3F3TXdYel9wZHJmdm43dDVSWElIX05QRWFzWkVaLTdubjJvcklRcnpwOGZaVXhVSlRqZFJlTVZPdmZ2VFMzX2d0Mk1za2xGTmxuTUxxWjgwWGZMYXVMU2pDbldndklkN3EtM0ZlVDZhZHVrZFo1NWN0NEhkcFBh?oc=5",
+          "sentiment": "positive",
+          "publisher": "TradingView"
+        },
+        {
+          "title": "Chevron Stock Gains 39.4% YTD: Can the Rally Continue Into 2027? - Zacks Investment Research",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYTZ6b0lJUGpEY1pWRmxRXy1kczN6QTlSS1lCM3Z6V3BtbENES1ZiVzRIMkpvTEczS3M5U2JXUnNsRG5jX0d0RkJ1SkljODVaeFhvTThEblR4YlN4YnFyaHk5VDhjZ0U2TXREWmZoQ3pieER4ek5aTHViVmNBYTBka0h6aTBReFhqSi0xSmF5NFVWQmFaYWJjVVBPbjVkYmdkMDdJ?oc=5",
+          "sentiment": "positive",
+          "publisher": "Zacks Investment Research"
         }
       ],
       "financials": {
         "op_margin": 0.15105,
         "rev_growth": 0.348,
-        "per": 12.882844
+        "per": 12.822348
       },
       "sector": "Energy",
-      "rvol": 0.6,
+      "rvol": 0.64,
       "scoreInputs": {
-        "bbLower": 204.5787329881506,
-        "ma60": 214.79633331298828,
-        "ma120": 202.29583346048992,
-        "macd": -1.4652749269295668,
-        "signal": -1.8115545058479732,
-        "stochK": 47.58341954703529
+        "bbLower": 204.55612595446792,
+        "ma60": 214.7888333638509,
+        "ma120": 202.56175015767414,
+        "macd": -1.379729708471558,
+        "signal": -1.7251895463727216,
+        "stochK": 47.44724344671993
       },
-      "quoteAsOf": "2026-12-03",
+      "quoteAsOf": "2026-12-04",
       "timezone": "America/New_York",
       "priceBasis": "unadjusted_close",
       "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-03T23:17:03+00:00",
-      "scoreAsOf": "2026-12-03T23:17:03+00:00",
-      "recommendationId": "US:CVX:2026-12-03T23:17:03+00:00"
-    },
-    {
-      "id": "EBAY",
-      "rank": 7,
-      "symbol": "EBAY",
-      "name": "eBay Inc.",
-      "market": "US",
-      "currentPrice": 107.39,
-      "changePercent": -1.52,
-      "buyZoneTop": 109.54,
-      "buyZoneBottom": 105.24,
-      "targetPrice": 118.13,
-      "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "RSI 과매도(강력) + 볼린저밴드 하단 근접 + 거래량 증가 + 스토캐스틱 과매도 + 이익률 우수 + 고성장주 + 저평가(PER)",
-      "score": 125,
-      "rsi": 27.06,
-      "history": [
-        {
-          "time": "11-05",
-          "price": 123.35,
-          "bb_upper": 126.18,
-          "bb_lower": 113.48
-        },
-        {
-          "time": "11-06",
-          "price": 121.96,
-          "bb_upper": 125.61,
-          "bb_lower": 115.03
-        },
-        {
-          "time": "11-09",
-          "price": 120.97,
-          "bb_upper": 125.21,
-          "bb_lower": 116.07
-        },
-        {
-          "time": "11-10",
-          "price": 123.52,
-          "bb_upper": 125.27,
-          "bb_lower": 116.71
-        },
-        {
-          "time": "11-11",
-          "price": 122.68,
-          "bb_upper": 125.16,
-          "bb_lower": 117.41
-        },
-        {
-          "time": "11-12",
-          "price": 120.14,
-          "bb_upper": 124.97,
-          "bb_lower": 117.32
-        },
-        {
-          "time": "11-13",
-          "price": 120.92,
-          "bb_upper": 124.98,
-          "bb_lower": 117.37
-        },
-        {
-          "time": "11-16",
-          "price": 120.89,
-          "bb_upper": 124.99,
-          "bb_lower": 117.4
-        },
-        {
-          "time": "11-17",
-          "price": 118.59,
-          "bb_upper": 125.04,
-          "bb_lower": 117.1
-        },
-        {
-          "time": "11-18",
-          "price": 121.46,
-          "bb_upper": 124.88,
-          "bb_lower": 117.11
-        },
-        {
-          "time": "11-19",
-          "price": 117.22,
-          "bb_upper": 124.95,
-          "bb_lower": 116.56
-        },
-        {
-          "time": "11-20",
-          "price": 115.59,
-          "bb_upper": 125.24,
-          "bb_lower": 115.69
-        },
-        {
-          "time": "11-23",
-          "price": 117.64,
-          "bb_upper": 125.29,
-          "bb_lower": 115.55
-        },
-        {
-          "time": "11-24",
-          "price": 113.77,
-          "bb_upper": 125.82,
-          "bb_lower": 114.61
-        },
-        {
-          "time": "11-25",
-          "price": 115.54,
-          "bb_upper": 126.0,
-          "bb_lower": 114.18
-        },
-        {
-          "time": "11-27",
-          "price": 113.33,
-          "bb_upper": 126.3,
-          "bb_lower": 113.09
-        },
-        {
-          "time": "11-30",
-          "price": 109.39,
-          "bb_upper": 127.06,
-          "bb_lower": 111.1
-        },
-        {
-          "time": "12-01",
-          "price": 109.0,
-          "bb_upper": 127.59,
-          "bb_lower": 109.38
-        },
-        {
-          "time": "12-02",
-          "price": 109.05,
-          "bb_upper": 128.04,
-          "bb_lower": 107.98
-        },
-        {
-          "time": "12-03",
-          "price": 107.39,
-          "bb_upper": 127.62,
-          "bb_lower": 106.62
-        }
-      ],
-      "news": [
-        {
-          "title": "EBAY Stock Quote Price and Forecast - CNN",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VSkNpSmhLODhETmRjN2dyZHhYWG5iUlBsQ1k5d2tVWDM1Q1pCMkpwU2FZUzk5Sm1lQm9EZklmc09xanBsQVFfd0Y3bEdob3BV?oc=5",
-          "sentiment": "neutral",
-          "publisher": "CNN"
-        },
-        {
-          "title": "GME, EBAY Stocks In Focus: GameStop’s ‘Game Informer Vault’ Auction Bid Reaches $100M On eBay - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUpoRjRLSkVaNWdGSHlJZzZmVktNODJES1F6R3ZlQnJ4UzVQQmhWU05wLVhyN0xNSko2MXFGa2ZDUXdWNHRWWnVHV0pSODdMdk9OaEhWaF9iQ2g2R0YyMHZJSUhJYUh6UkpaVFNfOEFXS29ydkNHckdWODliMUJ0Qmh5NDhEU3RLZ3B3WUxVSTRKSXdRRHVfR2N6SQ?oc=5",
-          "sentiment": "neutral",
-          "publisher": "Yahoo Finance"
-        },
-        {
-          "title": "EBay Is Back, Just in Time for the Holiday Shopping Season - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTkZSSzdUanhRUk5Td185WjJNRHgtMVhQTEE0VHBobjBmQjlvdVhSTlFkc2hkSzkyVGJXQld3UmZUSmhJdlVtMlpaRUNGS1NaZnRWVnFvem9qamVnRG1nOUtaSmNDOHdJWllFUWxJY3c3bjlPcmYzbg?oc=5",
-          "sentiment": "neutral",
-          "publisher": "Barron's"
-        }
-      ],
-      "financials": {
-        "op_margin": 0.21551001,
-        "rev_growth": 0.137,
-        "per": 15.589887
-      },
-      "sector": "Consumer Cyclical",
-      "rvol": 1.37,
-      "scoreInputs": {
-        "bbLower": 106.61793245288317,
-        "ma60": 114.77483342488607,
-        "ma120": 111.89208335876465,
-        "macd": -2.428621817101572,
-        "signal": -0.9428159822204935,
-        "stochK": 17.436733309860426
-      },
-      "quoteAsOf": "2026-12-03",
-      "timezone": "America/New_York",
-      "priceBasis": "unadjusted_close",
-      "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-03T23:17:03+00:00",
-      "scoreAsOf": "2026-12-03T23:17:03+00:00",
-      "recommendationId": "US:EBAY:2026-12-03T23:17:03+00:00"
+      "generatedAt": "2026-12-04T23:17:03+00:00",
+      "scoreAsOf": "2026-12-04T23:17:03+00:00",
+      "recommendationId": "US:CVX:2026-12-04T23:17:03+00:00"
     },
     {
       "id": "EOG",
-      "rank": 8,
+      "rank": 6,
       "symbol": "EOG",
       "name": "EOG Resources, Inc.",
       "market": "US",
-      "currentPrice": 149.75,
-      "changePercent": -2.39,
-      "buyZoneTop": 152.75,
-      "buyZoneBottom": 146.76,
-      "targetPrice": 164.73,
+      "currentPrice": 149.91,
+      "changePercent": 0.11,
+      "buyZoneTop": 152.91,
+      "buyZoneBottom": 146.91,
+      "targetPrice": 164.9,
       "targetMethod": "reference_close_plus_10_percent",
       "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 60일선 지지 + MACD 상승신호 + 장기 상승 추세 + 이익률 우수 + 고성장주 + 저평가(PER)",
       "score": 125,
-      "rsi": 39.3,
+      "rsi": 33.11,
       "history": [
-        {
-          "time": "11-05",
-          "price": 144.89,
-          "bb_upper": 167.93,
-          "bb_lower": 145.02
-        },
         {
           "time": "11-06",
           "price": 147.13,
@@ -1396,410 +1030,776 @@
           "price": 149.75,
           "bb_upper": 158.1,
           "bb_lower": 143.31
+        },
+        {
+          "time": "12-04",
+          "price": 149.91,
+          "bb_upper": 157.84,
+          "bb_lower": 144.07
         }
       ],
       "news": [
         {
-          "title": "EOG Resources, Inc. (EOG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByeVRlNlB4bWRETVNDVE01UEcydEhDbFo0MFFJRmhaWGVhVlNRazV0SlROVHF5dS0wc09ZMnlyMVRJaHg2bzJ1eDd5bmF6dGFz?oc=5",
+          "title": "EOG Resources Looks Undervalued: Should Investors Buy or Wait? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY0RIUmgyWUhfd1BlTmpNUWRpTWJkcUtCTzl0V0MyWDBLY2VlbFRTbzJjN3oxRXdqWGhPeTdlU0otUTJLS2dKVzA3N1BSWnd0NVVBOUt4Q2hiN0J6QnZMb2laeVRUd1VEdWNjZ3ZzZmlRR1diSmZXWHREaGdQUm0tSjZqd1EzOU1qYzB0dF9sRng1bTk4WGJIRVRmaktXMV9pR0hveXJnMEM0QQ?oc=5",
+          "sentiment": "positive",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Is EOG Resources Stock Outperforming the S&P 500? - Barchart.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUElwQUFnWWZLN21Fd05nUk1vRFNBLTRiajBPWGZGQlRrSGl3aUM5a04tdzJ5b0tvb3F4LUNlVTRQSXBMdlE3djFZcHBzNlFQTGJPb3dSNHNzU0VGcUU4cDdPekczalNVWjVkYnhGZmpGSzN0V2lZV0tkeVVPb1ZEZzJiejcyV0pTbTVtNTZZQXJZV1FmWmc?oc=5",
           "sentiment": "neutral",
-          "publisher": "Yahoo! Finance Canada"
+          "publisher": "Barchart.com"
         },
         {
-          "title": "Will Sustained Oil Price Strength Boost EOG's Profitability? - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVndOdFAxVHhySlRPQWpEMnU1LUxCZjNmck45eFUxanpaRTg5eFdzS2JneGg1WlRnUWtDWjhTYWZCX3RpZWxiN3g0eEZLQ25aMGVWUVpVaGgwTVU3cno2OG5yZVpkVWF3MzRKdUFDMUx1b3hoQ2twaXg5RUMzTmQ3a055cWk5U1dhU3lLNWNRRVhENEdhZ2tuMmxuVHlueGdTZ29FYkJfcExGQlY2UkdMaU5PZ0s5dw?oc=5",
+          "title": "EOG Resources Looks Undervalued: Should Investors Buy or Wait? - Yahoo Finance Singapore",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLXRFb3pfVUxBanYtMlIyOFRNd2FGNDFjVkJuel82US00cDJ3VXotTl9JNm1LNTVnWnZGQzZkUUVLcUVQTFlwRS1rYkdjVEo3dmE4czhPQjIwWEZCaVBqeFhXakJHcmpXRmc5TTNESzR5RE5kZ3NLZWI2Tk53WW8wbE15aDNzYVZteVlqNUtwS25GdDdP?oc=5",
           "sentiment": "positive",
-          "publisher": "TradingView"
-        },
-        {
-          "title": "Will Sustained Oil Price Strength Boost EOG's Profitability? - Zacks Investment Research",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlNDMWJWVGxha2FBdmEyU0VsWlB4Z3JQN1J3QkFvenQ1QmtxOFZQeDRsVXpIRGJvTmRxS2lBRFBVTGk4eExFQlZTR0FRcVVYSjhfc0N1cmdMZFVLWjJFTlRBZFltRlZaY1dfd01WNjZvYU5NQzJBdGY0OXZNWWRGSzZDb3pwM1dmMm5PcXdDWkJMdHhEQ0R4Y0NwUnE4VG80?oc=5",
-          "sentiment": "positive",
-          "publisher": "Zacks Investment Research"
+          "publisher": "Yahoo Finance Singapore"
         }
       ],
       "financials": {
         "op_margin": 0.3547,
         "rev_growth": 0.427,
-        "per": 8.803231
+        "per": 8.812637
       },
       "sector": "Energy",
       "rvol": 0.74,
       "scoreInputs": {
-        "bbLower": 143.31438094306927,
-        "ma60": 150.3046666463216,
-        "ma120": 145.4189998626709,
-        "macd": -0.6242712604268945,
-        "signal": -0.6713873400726639,
-        "stochK": 36.25645575342142
+        "bbLower": 144.07343496758472,
+        "ma60": 150.34549992879232,
+        "ma120": 145.56841659545898,
+        "macd": -0.6512386594357054,
+        "signal": -0.6673576039452722,
+        "stochK": 38.426636626168936
       },
-      "quoteAsOf": "2026-12-03",
+      "quoteAsOf": "2026-12-04",
       "timezone": "America/New_York",
       "priceBasis": "unadjusted_close",
       "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-03T23:17:03+00:00",
-      "scoreAsOf": "2026-12-03T23:17:03+00:00",
-      "recommendationId": "US:EOG:2026-12-03T23:17:03+00:00"
+      "generatedAt": "2026-12-04T23:17:03+00:00",
+      "scoreAsOf": "2026-12-04T23:17:03+00:00",
+      "recommendationId": "US:EOG:2026-12-04T23:17:03+00:00"
     },
     {
-      "id": "GDDY",
-      "rank": 9,
-      "symbol": "GDDY",
-      "name": "GoDaddy Inc.",
+      "id": "FISV",
+      "rank": 7,
+      "symbol": "FISV",
+      "name": "Fiserv, Inc.",
       "market": "US",
-      "currentPrice": 98.15,
-      "changePercent": -4.99,
-      "buyZoneTop": 100.11,
-      "buyZoneBottom": 96.19,
-      "targetPrice": 107.97,
+      "currentPrice": 54.01,
+      "changePercent": -2.05,
+      "buyZoneTop": 55.09,
+      "buyZoneBottom": 52.93,
+      "targetPrice": 59.41,
       "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "RSI 과매도(강력) + 볼린저밴드 하단 근접 + 거래량 증가 + 스토캐스틱 과매도 + 장기 상승 추세 + 이익률 우수 + 저평가(PER)",
+      "aiReason": "RSI 과매도(강력) + 볼린저밴드 하단 근접 + 60일선 지지 + 스토캐스틱 과매도 + 장기 상승 추세 + 저평가(PER)",
       "score": 125,
-      "rsi": 28.53,
+      "rsi": 26.73,
       "history": [
         {
-          "time": "11-05",
-          "price": 120.12,
-          "bb_upper": 120.57,
-          "bb_lower": 98.61
-        },
-        {
           "time": "11-06",
-          "price": 114.38,
-          "bb_upper": 120.98,
-          "bb_lower": 99.2
+          "price": 62.88,
+          "bb_upper": 62.31,
+          "bb_lower": 39.54
         },
         {
           "time": "11-09",
-          "price": 111.71,
-          "bb_upper": 120.83,
-          "bb_lower": 100.29
+          "price": 63.52,
+          "bb_upper": 64.24,
+          "bb_lower": 39.36
         },
         {
           "time": "11-10",
-          "price": 113.13,
-          "bb_upper": 120.75,
-          "bb_lower": 101.38
+          "price": 63.32,
+          "bb_upper": 65.83,
+          "bb_lower": 39.43
         },
         {
           "time": "11-11",
-          "price": 113.54,
-          "bb_upper": 120.6,
-          "bb_lower": 102.54
+          "price": 63.9,
+          "bb_upper": 67.25,
+          "bb_lower": 39.79
         },
         {
           "time": "11-12",
-          "price": 112.33,
-          "bb_upper": 120.63,
-          "bb_lower": 103.02
+          "price": 61.5,
+          "bb_upper": 68.07,
+          "bb_lower": 40.4
         },
         {
           "time": "11-13",
-          "price": 114.12,
-          "bb_upper": 120.64,
-          "bb_lower": 103.83
+          "price": 63.78,
+          "bb_upper": 69.13,
+          "bb_lower": 40.96
         },
         {
           "time": "11-16",
-          "price": 112.22,
-          "bb_upper": 120.5,
-          "bb_lower": 104.51
+          "price": 63.32,
+          "bb_upper": 69.93,
+          "bb_lower": 41.73
         },
         {
           "time": "11-17",
-          "price": 106.71,
-          "bb_upper": 120.65,
-          "bb_lower": 104.15
+          "price": 62.31,
+          "bb_upper": 70.44,
+          "bb_lower": 42.62
         },
         {
           "time": "11-18",
-          "price": 103.08,
-          "bb_upper": 121.22,
-          "bb_lower": 103.07
+          "price": 60.48,
+          "bb_upper": 70.59,
+          "bb_lower": 43.7
         },
         {
           "time": "11-19",
-          "price": 102.15,
-          "bb_upper": 121.54,
-          "bb_lower": 101.5
+          "price": 56.62,
+          "bb_upper": 70.55,
+          "bb_lower": 44.32
         },
         {
           "time": "11-20",
-          "price": 99.53,
-          "bb_upper": 122.19,
-          "bb_lower": 99.52
+          "price": 55.88,
+          "bb_upper": 70.38,
+          "bb_lower": 45.09
         },
         {
           "time": "11-23",
-          "price": 101.78,
-          "bb_upper": 122.49,
-          "bb_lower": 98.42
+          "price": 57.02,
+          "bb_upper": 70.03,
+          "bb_lower": 46.31
         },
         {
           "time": "11-24",
-          "price": 102.28,
-          "bb_upper": 122.71,
-          "bb_lower": 97.81
+          "price": 58.62,
+          "bb_upper": 69.45,
+          "bb_lower": 48.01
         },
         {
           "time": "11-25",
-          "price": 105.14,
-          "bb_upper": 122.74,
-          "bb_lower": 97.63
+          "price": 59.78,
+          "bb_upper": 68.75,
+          "bb_lower": 49.9
         },
         {
           "time": "11-27",
-          "price": 103.07,
-          "bb_upper": 122.86,
-          "bb_lower": 97.23
+          "price": 61.49,
+          "bb_upper": 67.93,
+          "bb_lower": 52.02
         },
         {
           "time": "11-30",
-          "price": 103.29,
-          "bb_upper": 122.03,
-          "bb_lower": 96.66
+          "price": 58.59,
+          "bb_upper": 66.89,
+          "bb_lower": 53.92
         },
         {
           "time": "12-01",
-          "price": 101.5,
-          "bb_upper": 121.26,
-          "bb_lower": 95.93
+          "price": 57.53,
+          "bb_upper": 66.01,
+          "bb_lower": 55.37
         },
         {
           "time": "12-02",
-          "price": 103.3,
-          "bb_upper": 120.74,
-          "bb_lower": 95.43
+          "price": 57.2,
+          "bb_upper": 66.08,
+          "bb_lower": 55.17
         },
         {
           "time": "12-03",
-          "price": 98.15,
-          "bb_upper": 119.51,
-          "bb_lower": 94.64
+          "price": 55.14,
+          "bb_upper": 66.21,
+          "bb_lower": 54.35
+        },
+        {
+          "time": "12-04",
+          "price": 54.01,
+          "bb_upper": 66.28,
+          "bb_lower": 53.41
         }
       ],
       "news": [
         {
-          "title": "symbol__ Stock Quote Price and Forecast - CNN",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAycWQ3VlZXbVh2STA1S1JSS0c5UXNIQS1BNGtTeWlxelZ1Z0R1YVQ1djBUZHFoRFpmSnFzN3kxOElqQmV2RzZGaDZ1eTlFTEZS?oc=5",
-          "sentiment": "neutral",
-          "publisher": "CNN"
-        },
-        {
-          "title": "GoDaddy Inc. (GDDY) Stock Forecasts - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3Znb0tTZnEzRU5GY0V2MEF1N0tyTDhkMldkWlgyUmc5WWh6QkFiQjJWV3lzUEFNTXVtckNMdXdYb3c4VHpDMDljTU1PM1hUQXUtX0NWNmRYYjhDSjRGNy05Qi1saktsOUt6dmVYRnFaMHRWQjB0bHRZM2x5X1lYQV9BLV9vWnV3WTZ3OA?oc=5",
+          "title": "Why Fiserv Stock Suffered From a Case of The Mondays - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa2V2THp4M0ZiVWdkcFZHQUE1WVFkLXhfOVhad3F0aTVlQ0wxdHdpOHU0bm8xWG9vUk5VdVZ2OVB6ZnlHWjhtZEJTOXB1Sl9Pb3V2V0ttUHhiQUdRN2xOdnlMTWtPck9OelZWMWN5NzltNDlWZXQ5T2Z6UlNicUlZNmdHMXFPcjhXaE9SQ3Q3d3FlY2N0R3JRM3F4RQ?oc=5",
           "sentiment": "neutral",
           "publisher": "Yahoo Finance"
         },
         {
-          "title": "GoDaddy (NYSE:GDDY) Stock Price Target Cut by Wedbush - MarketBeat",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWpKYnphTVZwQ1BISzBOQjh4NGJfbTJQcjhVQmNnNjZfbExiVEpnMkV2LXlPMWVTcWNZZVctQUJtWHI4Tlowby1FZHp4a0VVdEEwTE5UZnBSS09mZlNhNkdwMVIzNklKdWRxaTU3WFZKTjc0clBGalYya0hiSFgwVHJCRms4VHdFZmlXcEtOMkU0d1pBc25fY2dpcXdhQjBid2s2R19Uc1ppVWVCdnVfQ3A2dw?oc=5",
+          "title": "Fiserv: Disastrous Results, But The Stock Rises (NASDAQ:FISV) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVViU1JjUHo3OHBlZV9VWGU2Ukd4SzlVWE1VQ1poUlV0a3VEMEZhbENxbDVoQ194S01sYzY5Z1ltRWN2TkdiZURJdU5veHFDOXlQMTNRLS1tTHlRRFliVS1hMzhjd2ZObWF2dlkxLVpNZno3aEFoVnV4cEZTMUVobHhHM0RFU0FoT0d5WTEyTQ?oc=5",
           "sentiment": "neutral",
-          "publisher": "MarketBeat"
+          "publisher": "Seeking Alpha"
+        },
+        {
+          "title": "PYPL Vs FISV Vs TOST: Which Company Is Winning The Fintech Race? - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSWJWRlFRM1F4TEZOblJHUW9VaGRVR2xXVDV0ZUJXWjhOSEhJamFFUkZReWpEMjduLUp6cG5zaXZzYVhPQ0RFRVU4YTdXcmpOaFJFbFo3OVJmd0hHZ1p3MlRzWUEzOEpJV2dqTkZFSFVmSGtfblZZZ2dSVkVHdmc0bGhZeUFZbXBUNkhZVjFuSmUyeVZKaGxDMUdHZWkxRWVzV0RtbXAwa21Pd2dGSUJHcUdITEhUaUFwVHVvVFJFMA?oc=5",
+          "sentiment": "neutral",
+          "publisher": "TradingView"
         }
       ],
       "financials": {
-        "op_margin": 0.26051,
-        "rev_growth": 0.06,
-        "per": 8.617208
+        "op_margin": null,
+        "rev_growth": null,
+        "per": 6.7854486
       },
-      "sector": "Technology",
-      "rvol": 1.27,
+      "sector": "기타",
+      "rvol": 0.9,
       "scoreInputs": {
-        "bbLower": 94.64057706927517,
-        "ma60": 104.70466651916504,
-        "ma120": 98.0211664199829,
-        "macd": -2.0427180846396595,
-        "signal": -1.0958140564365704,
-        "stochK": 6.263937072674063
+        "bbLower": 53.413624769038286,
+        "ma60": 52.27966677347819,
+        "ma120": 51.91641686757406,
+        "macd": 0.47856836578429807,
+        "signal": 1.5425716511230387,
+        "stochK": 4.17019593914793
       },
-      "quoteAsOf": "2026-12-03",
+      "quoteAsOf": "2026-12-04",
       "timezone": "America/New_York",
       "priceBasis": "unadjusted_close",
       "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-03T23:17:03+00:00",
-      "scoreAsOf": "2026-12-03T23:17:03+00:00",
-      "recommendationId": "US:GDDY:2026-12-03T23:17:03+00:00"
+      "generatedAt": "2026-12-04T23:17:03+00:00",
+      "scoreAsOf": "2026-12-04T23:17:03+00:00",
+      "recommendationId": "US:FISV:2026-12-04T23:17:03+00:00"
     },
     {
-      "id": "KEY",
-      "rank": 10,
-      "symbol": "KEY",
-      "name": "KeyCorp",
+      "id": "HBAN",
+      "rank": 8,
+      "symbol": "HBAN",
+      "name": "Huntington Bancshares Incorpora",
       "market": "US",
-      "currentPrice": 19.47,
-      "changePercent": -2.45,
-      "buyZoneTop": 19.86,
-      "buyZoneBottom": 19.08,
-      "targetPrice": 21.42,
+      "currentPrice": 14.3,
+      "changePercent": -0.28,
+      "buyZoneTop": 14.59,
+      "buyZoneBottom": 14.01,
+      "targetPrice": 15.73,
       "targetMethod": "reference_close_plus_10_percent",
       "aiReason": "RSI 과매도(강력) + 볼린저밴드 하단 근접 + 거래량 증가 + 스토캐스틱 과매도 + 이익률 우수 + 고성장주 + 저평가(PER)",
       "score": 125,
-      "rsi": 28.27,
+      "rsi": 25.0,
       "history": [
         {
-          "time": "11-05",
-          "price": 20.96,
-          "bb_upper": 22.03,
-          "bb_lower": 19.48
-        },
-        {
           "time": "11-06",
-          "price": 20.85,
-          "bb_upper": 22.02,
-          "bb_lower": 19.58
+          "price": 15.47,
+          "bb_upper": 16.16,
+          "bb_lower": 15.06
         },
         {
           "time": "11-09",
-          "price": 21.41,
-          "bb_upper": 22.07,
-          "bb_lower": 19.67
+          "price": 15.92,
+          "bb_upper": 16.19,
+          "bb_lower": 15.07
         },
         {
           "time": "11-10",
-          "price": 21.34,
-          "bb_upper": 22.07,
-          "bb_lower": 19.81
+          "price": 15.84,
+          "bb_upper": 16.2,
+          "bb_lower": 15.13
         },
         {
           "time": "11-11",
-          "price": 21.44,
-          "bb_upper": 22.03,
-          "bb_lower": 20.01
+          "price": 15.88,
+          "bb_upper": 16.17,
+          "bb_lower": 15.23
         },
         {
           "time": "11-12",
-          "price": 21.33,
-          "bb_upper": 21.97,
-          "bb_lower": 20.21
+          "price": 15.73,
+          "bb_upper": 16.16,
+          "bb_lower": 15.28
         },
         {
           "time": "11-13",
-          "price": 21.46,
-          "bb_upper": 21.89,
-          "bb_lower": 20.44
+          "price": 15.82,
+          "bb_upper": 16.14,
+          "bb_lower": 15.36
         },
         {
           "time": "11-16",
-          "price": 21.23,
-          "bb_upper": 21.66,
-          "bb_lower": 20.8
+          "price": 15.63,
+          "bb_upper": 16.08,
+          "bb_lower": 15.46
         },
         {
           "time": "11-17",
-          "price": 20.74,
-          "bb_upper": 21.67,
-          "bb_lower": 20.78
+          "price": 15.2,
+          "bb_upper": 16.14,
+          "bb_lower": 15.36
         },
         {
           "time": "11-18",
-          "price": 20.48,
-          "bb_upper": 21.75,
-          "bb_lower": 20.65
+          "price": 14.94,
+          "bb_upper": 16.24,
+          "bb_lower": 15.18
         },
         {
           "time": "11-19",
-          "price": 20.03,
-          "bb_upper": 21.9,
-          "bb_lower": 20.38
+          "price": 14.71,
+          "bb_upper": 16.36,
+          "bb_lower": 14.97
         },
         {
           "time": "11-20",
-          "price": 19.45,
-          "bb_upper": 22.13,
-          "bb_lower": 19.99
+          "price": 14.28,
+          "bb_upper": 16.52,
+          "bb_lower": 14.66
         },
         {
           "time": "11-23",
-          "price": 19.82,
-          "bb_upper": 22.19,
-          "bb_lower": 19.79
+          "price": 14.72,
+          "bb_upper": 16.55,
+          "bb_lower": 14.54
         },
         {
           "time": "11-24",
-          "price": 19.97,
-          "bb_upper": 22.21,
-          "bb_lower": 19.65
+          "price": 14.78,
+          "bb_upper": 16.55,
+          "bb_lower": 14.44
         },
         {
           "time": "11-25",
-          "price": 20.22,
-          "bb_upper": 22.19,
-          "bb_lower": 19.57
+          "price": 14.88,
+          "bb_upper": 16.54,
+          "bb_lower": 14.37
         },
         {
           "time": "11-27",
-          "price": 20.5,
-          "bb_upper": 22.12,
-          "bb_lower": 19.54
+          "price": 15.04,
+          "bb_upper": 16.48,
+          "bb_lower": 14.33
         },
         {
           "time": "11-30",
-          "price": 20.34,
-          "bb_upper": 22.09,
-          "bb_lower": 19.49
+          "price": 14.9,
+          "bb_upper": 16.45,
+          "bb_lower": 14.28
         },
         {
           "time": "12-01",
-          "price": 19.93,
-          "bb_upper": 22.03,
-          "bb_lower": 19.4
+          "price": 14.7,
+          "bb_upper": 16.37,
+          "bb_lower": 14.22
         },
         {
           "time": "12-02",
-          "price": 19.96,
-          "bb_upper": 21.98,
-          "bb_lower": 19.32
+          "price": 14.67,
+          "bb_upper": 16.32,
+          "bb_lower": 14.16
         },
         {
           "time": "12-03",
-          "price": 19.47,
-          "bb_upper": 21.9,
-          "bb_lower": 19.19
+          "price": 14.34,
+          "bb_upper": 16.23,
+          "bb_lower": 14.08
+        },
+        {
+          "time": "12-04",
+          "price": 14.3,
+          "bb_upper": 16.2,
+          "bb_lower": 13.97
         }
       ],
       "news": [
         {
-          "title": "KeyCorp (KEY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Na2xfWUJPSllNTGZEYWRaRzR3dzdaZ2lvRmd2Tk1lSE9QSDlpcDlhRUFYajZWWUk3Wm9ETU4tOEI3UC1mRG43M2t0SnlZOGRR?oc=5",
+          "title": "Helvetia Baloise Holding (SWX:HBAN) Stock May Be 35% Undervalued On Excess Returns - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNUZsN3BrMFBHMDY5ZEpoTDMtY0Vpa25TWDFDVlp1dE1iUTV1RDFxX1RwNTc4VlhBZjNCMWZkel9IRl96dXVsamxwZEw3Y1dKTWRMYnlVTDFLdDNMV2FTeVpRWEtZcmhjblRRbjAtYWR2cEtZaVlNZjl0dEMzRVU0ZXJSZDZVTEFER0VxLXUwSFZaQWZGS2tHaEJhZVRRa28?oc=5",
           "sentiment": "neutral",
-          "publisher": "Yahoo! Finance Canada"
+          "publisher": "Yahoo Finance"
         },
         {
-          "title": "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYWtIQmNBZEwta0VpU1otdzYyM3Z2R1kwYXRPRno5N3I2VVF0bDViUUlRd1hJQldGMEo4VTZQX2VkamljMGMydC0wZ1poWU9HR25xR28tbFVoUDk4cGdVREVZOWtVajFnYVVzakNFRFVac01PcV9DaUJzQ0ZlMkdFU3hyTXJzYnphbE41TzNwYXFKbk9vSWJMSVBIWUc4NUpoYTB6QjVWTWw0YlJvandMMUlNX3d3aGtPNFRYWDhTeE5WdmdRZ1hDRFlWMlVHQVk?oc=5",
+          "title": "Huntington Bancshares (HBAN) Stock Looks Undervalued Based On Earnings Today - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkRMNE5sbHhlbmtmSVVLN0k4UXN0bjFDRkdHU2taR1h2ZmtkUmdFdWkzemFKcXdCNGItUWdOVUR0dmVwR1hiclZIMGthSFNHSUl5X18tdmlGUjJSNE9KODNsQjZIUjJlV3g5QmhwN3dlM3dMNlZlTVhwR25HQTRmQkRrbFZGUXdMSTZtZTRRTlRwSTktdUw3LUlvNkhYNF9iYmV1X3VKSFczelNWRWVTWWwwQkwxUXVITlhLUFpQS090Wm5ZNE9Zd1VHUmFCT1pFUkHSAdcBQVVfeXFMTnZ5QjlGZ1FrSGxpU2t4bUtnc2pKVTROUGpJT1ZOT1pUcko0c0dQb1VPNmdGTXZIQmZ6N0hUVjBqbTEzY2N4WlZJZDY2Q0p6UGVJOVhlTC1UX0syQ1AtR2NfbFRwbGNwTVNnUDlEcEdfWHluZmpVWXNpT0NQX2RUMVEtdjlkaXdHaTJua1VxMUQ3Nm5WWEd4NkxfX1V3UlZBVlhvTzQ1VXdzcXRJRWRMNXRWNlBvN25POEMtT1pkLTltTlBFRnA5T20xMVNUWUZpb18yMHY1ZGc?oc=5",
+          "sentiment": "neutral",
+          "publisher": "Simply Wall St"
+        },
+        {
+          "title": "Huntington Bancshares (HBAN) Stock May Trade Below Fair Value On Earnings - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUElNOE5ZZmJLajZGSENYMEk1YnhsQXBIanhXWjhKUXNwTV82bU1vVHZJWGltMS0yWDFNZWNBVFgxTzFOU1N5b0w4WVFXMGJHN0g0UEZmX0ItVkVWVDlsWFZ3U1Q0bFEwMVlhcElQcHhUYWQ0SDNjWkczR0lvU1VfTjFVSTF5Umc4YzRYVTdUdUlHczhzV0ljZVpOZ1NzMzFmM0Rz?oc=5",
+          "sentiment": "neutral",
+          "publisher": "Yahoo Finance"
+        }
+      ],
+      "financials": {
+        "op_margin": 0.40458,
+        "rev_growth": 0.322,
+        "per": 8.179047
+      },
+      "sector": "Financial Services",
+      "rvol": 1.47,
+      "scoreInputs": {
+        "bbLower": 13.971136029645086,
+        "ma60": 15.454499991734822,
+        "ma120": 16.450750056902567,
+        "macd": -0.30938839524957906,
+        "signal": -0.24605831396526434,
+        "stochK": 6.547654188673076
+      },
+      "quoteAsOf": "2026-12-04",
+      "timezone": "America/New_York",
+      "priceBasis": "unadjusted_close",
+      "analysisMethod": "rules_v1",
+      "generatedAt": "2026-12-04T23:17:03+00:00",
+      "scoreAsOf": "2026-12-04T23:17:03+00:00",
+      "recommendationId": "US:HBAN:2026-12-04T23:17:03+00:00"
+    },
+    {
+      "id": "NOW",
+      "rank": 9,
+      "symbol": "NOW",
+      "name": "ServiceNow, Inc.",
+      "market": "US",
+      "currentPrice": 84.46,
+      "changePercent": -3.75,
+      "buyZoneTop": 86.15,
+      "buyZoneBottom": 82.77,
+      "targetPrice": 92.91,
+      "targetMethod": "reference_close_plus_10_percent",
+      "aiReason": "RSI 과매도(강력) + 볼린저밴드 하단 근접 + MACD 상승신호 + 스토캐스틱 과매도 + 고성장주 + 저평가(PER)",
+      "score": 120,
+      "rsi": 18.42,
+      "history": [
+        {
+          "time": "11-06",
+          "price": 101.97,
+          "bb_upper": 177.57,
+          "bb_lower": 90.39
+        },
+        {
+          "time": "11-09",
+          "price": 102.76,
+          "bb_upper": 177.73,
+          "bb_lower": 86.47
+        },
+        {
+          "time": "11-10",
+          "price": 99.61,
+          "bb_upper": 177.9,
+          "bb_lower": 82.41
+        },
+        {
+          "time": "11-11",
+          "price": 102.76,
+          "bb_upper": 177.31,
+          "bb_lower": 79.28
+        },
+        {
+          "time": "11-12",
+          "price": 100.66,
+          "bb_upper": 175.42,
+          "bb_lower": 76.37
+        },
+        {
+          "time": "11-13",
+          "price": 102.25,
+          "bb_upper": 173.9,
+          "bb_lower": 73.92
+        },
+        {
+          "time": "11-16",
+          "price": 99.37,
+          "bb_upper": 171.68,
+          "bb_lower": 71.54
+        },
+        {
+          "time": "11-17",
+          "price": 92.9,
+          "bb_upper": 168.6,
+          "bb_lower": 68.96
+        },
+        {
+          "time": "11-18",
+          "price": 90.59,
+          "bb_upper": 164.23,
+          "bb_lower": 67.07
+        },
+        {
+          "time": "11-19",
+          "price": 88.87,
+          "bb_upper": 158.1,
+          "bb_lower": 66.39
+        },
+        {
+          "time": "11-20",
+          "price": 87.61,
+          "bb_upper": 150.12,
+          "bb_lower": 67.24
+        },
+        {
+          "time": "11-23",
+          "price": 91.72,
+          "bb_upper": 140.22,
+          "bb_lower": 70.49
+        },
+        {
+          "time": "11-24",
+          "price": 91.74,
+          "bb_upper": 128.63,
+          "bb_lower": 75.78
+        },
+        {
+          "time": "11-25",
+          "price": 92.16,
+          "bb_upper": 113.47,
+          "bb_lower": 85.14
+        },
+        {
+          "time": "11-27",
+          "price": 92.8,
+          "bb_upper": 112.02,
+          "bb_lower": 84.9
+        },
+        {
+          "time": "11-30",
+          "price": 90.68,
+          "bb_upper": 111.35,
+          "bb_lower": 84.13
+        },
+        {
+          "time": "12-01",
+          "price": 90.58,
+          "bb_upper": 110.35,
+          "bb_lower": 83.59
+        },
+        {
+          "time": "12-02",
+          "price": 90.04,
+          "bb_upper": 108.42,
+          "bb_lower": 83.6
+        },
+        {
+          "time": "12-03",
+          "price": 87.75,
+          "bb_upper": 106.33,
+          "bb_lower": 83.59
+        },
+        {
+          "time": "12-04",
+          "price": 84.46,
+          "bb_upper": 105.79,
+          "bb_lower": 82.34
+        }
+      ],
+      "news": [
+        {
+          "title": "ServiceNow (NOW) Stock: An Oversold AI Opportunity With Nearly 77% Upside? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkdzNlpfRjJsQV9OWFByOUdXbURPNUNTcDFuUEg0cl9zSU5kVTVrNU03Vl9NU3BGa1BMeFdBbnMwRXBYTU1MZF9sbHRDaXVCZ0hmMEFCb215ZUt4NERkdkVjLXhXdzJJdjBmSU1SV1hYNXpPMHBhYnJQRmZkLTFTLWYteFpJT0JHOU9Wb0hZbkVaeDVJclBmdlQ1VTZHUQ?oc=5",
+          "sentiment": "neutral",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Is Marvell Stock a Buy Right Now? - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wRFZFMGwzNmljYS1CUi1mMjlGZzRSMndma3dENG1RNG9TWlhlZlU5RGsxQzEzTmJwWU9mbFlhQVZvMXJYRWw0Mkt2RXBmZjFwamJYQUVvUUQ0aF82bUpRVnFwamRQTmhSODBR?oc=5",
           "sentiment": "positive",
-          "publisher": "CNBC"
+          "publisher": "Nasdaq"
         },
         {
-          "title": "History Says This Proven Investing Strategy Is Key to Preparing for a Bear Market - The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWxqXzFyMmdqWEZqdThqTENwN0JrOF8yQ3g5bGk0VDU2cVFZM09UbkZncnd0M2poaXBNWU11WEZwQ2ZzZTFqTzRnRGdmWEh3VGQ1a0paS240UFdvcklFM1pwVDVUdzBpd2lQWkV5VWV5dDVGLUNNRjdKUldDd0NleWVqbmprcGdTTklEcTNITTdZMUN6dU5OMl91b0MwZWFOV29WcmpvQVFQNW9sY18wbWZ1T3hVVVBkQ3JIeDVGMUtHQQ?oc=5",
-          "sentiment": "neutral",
+          "title": "Is AMD Stock a Buy Right Now? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fanZTV3lVTEc3ZDd2cDJJeThSMWk4OVBXVmpJRXhaQXVkd3poaHNIUUpmSVVfdG1zWHd2Ui1XaHBTTUo3UUY1OGpucll3T242SlJ5eTkzd0tacElOVnVxME83NUdzenN4YlFxaE9GWlduZFFTQ2tUdDhHTQ?oc=5",
+          "sentiment": "positive",
           "publisher": "The Motley Fool"
         }
       ],
       "financials": {
-        "op_margin": 0.35525,
-        "rev_growth": 0.115,
-        "per": 8.948885
+        "op_margin": 0.12753999,
+        "rev_growth": 0.205,
+        "per": 17.608599
       },
-      "sector": "Financial Services",
-      "rvol": 1.3,
+      "sector": "Technology",
+      "rvol": 1.04,
       "scoreInputs": {
-        "bbLower": 19.188664521297362,
-        "ma60": 20.636833254496256,
-        "ma120": 21.668333323796592,
-        "macd": -0.29119540842722813,
-        "signal": -0.19438977945194874,
-        "stochK": 5.963263420558065
+        "bbLower": 82.33697766906795,
+        "ma60": 122.30666694641113,
+        "ma120": 118.75000019073487,
+        "macd": -8.947836758671585,
+        "signal": -9.712261327269227,
+        "stochK": 2.834919291293502
       },
-      "quoteAsOf": "2026-12-03",
+      "quoteAsOf": "2026-12-04",
       "timezone": "America/New_York",
       "priceBasis": "unadjusted_close",
       "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-03T23:17:03+00:00",
-      "scoreAsOf": "2026-12-03T23:17:03+00:00",
-      "recommendationId": "US:KEY:2026-12-03T23:17:03+00:00"
+      "generatedAt": "2026-12-04T23:17:03+00:00",
+      "scoreAsOf": "2026-12-04T23:17:03+00:00",
+      "recommendationId": "US:NOW:2026-12-04T23:17:03+00:00"
+    },
+    {
+      "id": "AZO",
+      "rank": 10,
+      "symbol": "AZO",
+      "name": "AutoZone, Inc.",
+      "market": "US",
+      "currentPrice": 3145.99,
+      "changePercent": -0.34,
+      "buyZoneTop": 3208.91,
+      "buyZoneBottom": 3083.07,
+      "targetPrice": 3460.59,
+      "targetMethod": "reference_close_plus_10_percent",
+      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 60일선 지지 + 스토캐스틱 과매도 + 장기 상승 추세 + 이익률 우수 + 저평가(PER)",
+      "score": 115,
+      "rsi": 38.85,
+      "history": [
+        {
+          "time": "11-06",
+          "price": 3216.35,
+          "bb_upper": 3390.58,
+          "bb_lower": 2896.51
+        },
+        {
+          "time": "11-09",
+          "price": 3251.27,
+          "bb_upper": 3383.78,
+          "bb_lower": 2938.56
+        },
+        {
+          "time": "11-10",
+          "price": 3217.44,
+          "bb_upper": 3361.8,
+          "bb_lower": 2992.96
+        },
+        {
+          "time": "11-11",
+          "price": 3237.73,
+          "bb_upper": 3330.75,
+          "bb_lower": 3056.61
+        },
+        {
+          "time": "11-12",
+          "price": 3252.19,
+          "bb_upper": 3327.15,
+          "bb_lower": 3079.48
+        },
+        {
+          "time": "11-13",
+          "price": 3259.7,
+          "bb_upper": 3330.1,
+          "bb_lower": 3090.43
+        },
+        {
+          "time": "11-16",
+          "price": 3269.78,
+          "bb_upper": 3329.02,
+          "bb_lower": 3108.7
+        },
+        {
+          "time": "11-17",
+          "price": 3279.12,
+          "bb_upper": 3334.47,
+          "bb_lower": 3115.14
+        },
+        {
+          "time": "11-18",
+          "price": 3308.69,
+          "bb_upper": 3343.26,
+          "bb_lower": 3121.55
+        },
+        {
+          "time": "11-19",
+          "price": 3277.44,
+          "bb_upper": 3344.13,
+          "bb_lower": 3121.36
+        },
+        {
+          "time": "11-20",
+          "price": 3255.43,
+          "bb_upper": 3346.24,
+          "bb_lower": 3124.71
+        },
+        {
+          "time": "11-23",
+          "price": 3285.06,
+          "bb_upper": 3350.94,
+          "bb_lower": 3129.51
+        },
+        {
+          "time": "11-24",
+          "price": 3355.69,
+          "bb_upper": 3363.12,
+          "bb_lower": 3138.58
+        },
+        {
+          "time": "11-25",
+          "price": 3404.46,
+          "bb_upper": 3385.97,
+          "bb_lower": 3140.51
+        },
+        {
+          "time": "11-27",
+          "price": 3399.21,
+          "bb_upper": 3398.32,
+          "bb_lower": 3154.37
+        },
+        {
+          "time": "11-30",
+          "price": 3266.23,
+          "bb_upper": 3392.58,
+          "bb_lower": 3169.75
+        },
+        {
+          "time": "12-01",
+          "price": 3220.99,
+          "bb_upper": 3393.57,
+          "bb_lower": 3165.56
+        },
+        {
+          "time": "12-02",
+          "price": 3175.13,
+          "bb_upper": 3396.45,
+          "bb_lower": 3160.19
+        },
+        {
+          "time": "12-03",
+          "price": 3156.61,
+          "bb_upper": 3397.56,
+          "bb_lower": 3142.19
+        },
+        {
+          "time": "12-04",
+          "price": 3145.99,
+          "bb_upper": 3399.32,
+          "bb_lower": 3124.13
+        }
+      ],
+      "news": [
+        {
+          "title": "AutoZone (AZO) Stock May Be Fairly Priced On Cash Flow - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRW1nNHBrM21yMlZnSjhWQndHeHA4YWJGYUUxaXVURl9vNmt2S0pNWWhGU2ZKNVNUX0Q4QThhM3pFY3hOZ0Z2TFFyV3pic2JIWm12SXpvM0E4SURMMVE5UXpYU0szaWhvRkphUVJKQXRlOVUtTmc5LWlYWWlRQ2NvZWNJUk9qN0ZvaW9LU3p6aWtVSU5ac1QzME9R?oc=5",
+          "sentiment": "neutral",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Can Cheap AutoZone Stock Rise 30% From Here? - Trefis",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmY3S1lvVVBYQkgxaXl2cEtiZkNOMU13NlBzeVZHYlhzcU92d211aXVoeVR2d2FUZ2hlNTFBSy1FSV95YWd1NDU2RFlkM0taMWJHMzZaUjdiYUcxQnFEWmtjRlRmQlZGLUhYcEhVcHctYlJ4c2JERnJ0MmdUTWtMNTNfZXdpczJ6RkxhWnJhakNkQUdzcTdaTGNvN1hEaTZHRGctMQ?oc=5",
+          "sentiment": "neutral",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "What Analyst Projections for Key Metrics Reveal About AutoZone (AZO) Q1 Earnings - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZXFzQ1AxM005Mi1OMTVNemFXOEU1TkJiNEFlMWdwUFZfYnptMWhvdTlYM3J1VktzdUYyRVBBeWtoS2VPSlloeThhTUdDOGxKQ2szUDZOaVR3WHA0ODFJZElNeHBVY051QmJMQTM4ejM5YkNIcVpxQksxNUQxQUp5LVdUcjJPOVBPaFhobF9JSDJUNGRLZ0trNGZ1M242LVBaWTZCMDRHa3RPdw?oc=5",
+          "sentiment": "neutral",
+          "publisher": "Nasdaq"
+        }
+      ],
+      "financials": {
+        "op_margin": 0.17679001,
+        "rev_growth": 0.056,
+        "per": 16.44007
+      },
+      "sector": "Consumer Cyclical",
+      "rvol": 1.09,
+      "scoreInputs": {
+        "bbLower": 3124.128592237272,
+        "ma60": 3084.147342936198,
+        "ma120": 3058.365338134766,
+        "macd": 13.77576415027761,
+        "signal": 42.364246018438834,
+        "stochK": 6.886917542655248
+      },
+      "quoteAsOf": "2026-12-04",
+      "timezone": "America/New_York",
+      "priceBasis": "unadjusted_close",
+      "analysisMethod": "rules_v1",
+      "generatedAt": "2026-12-04T23:17:03+00:00",
+      "scoreAsOf": "2026-12-04T23:17:03+00:00",
+      "recommendationId": "US:AZO:2026-12-04T23:17:03+00:00"
     },
     {
       "id": "068760.KQ",
@@ -3604,17 +3604,17 @@
   ],
   "markets": {
     "US": {
-      "generatedAt": "2026-12-03T23:17:03+00:00",
-      "quoteAsOf": "2026-12-02",
+      "generatedAt": "2026-12-04T23:17:03+00:00",
+      "quoteAsOf": "2026-12-01",
       "stale": false,
       "status": "fresh",
       "timezone": "America/New_York",
-      "attemptedAt": "2026-12-03T23:17:03+00:00",
+      "attemptedAt": "2026-12-04T23:17:03+00:00",
       "errorCount": 0,
       "universeError": null,
       "attemptedCount": 518,
       "observedCount": 518,
-      "filteredCount": 6,
+      "filteredCount": 8,
       "quotePrecision": "session-date",
       "freshnessLimitCalendarDays": 4
     },
@@ -3634,17 +3634,17 @@
       "freshnessLimitCalendarDays": 4
     }
   },
-  "generatedAt": "2026-12-04T08:48:03+00:00",
-  "timestamp": "2026-12-04T08:48:03+00:00",
+  "generatedAt": "2026-12-04T23:17:03+00:00",
+  "timestamp": "2026-12-04T23:17:03+00:00",
   "analysisMethod": "rules_v1",
   "methodology": "규칙 기반 기술·재무 스크리닝. 기준 가격은 예측·수익 보장이 아닙니다.",
   "market_status": {
     "US": {
       "name": "S&P 500",
-      "current": 7405.98,
-      "change": 0.06,
-      "status": "NEUTRAL",
-      "message": "보합세 ➖"
+      "current": 7297.07,
+      "change": -1.47,
+      "status": "BAD",
+      "message": "하락세 ☁️"
     },
     "KR": {
       "name": "KOSPI",
@@ -3655,18 +3655,18 @@
     },
     "VIX": {
       "name": "공포지수",
-      "current": 21.21,
-      "change": 14.9,
+      "current": 21.67,
+      "change": 17.39,
       "status": "BAD",
       "message": "공포 구간 😨"
     }
   },
   "dominant_sectors": [
-    "Financial Services",
-    "Healthcare"
+    "Energy",
+    "Financial Services"
   ],
   "notification": {
     "title": "DailyPick10 데이터 업데이트",
-    "body": "한국 주식 후보: 068760, 145020"
+    "body": "미국 주식 후보: MDT, ORCL"
   }
 }

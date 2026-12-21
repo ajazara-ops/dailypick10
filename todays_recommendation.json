@@ -1807,22 +1807,16 @@
       "symbol": "041510",
       "name": "SME",
       "market": "KR",
-      "currentPrice": 86400.0,
-      "changePercent": -1.14,
-      "buyZoneTop": 88128.0,
-      "buyZoneBottom": 84672.0,
-      "targetPrice": 95040.0,
+      "currentPrice": 87000.0,
+      "changePercent": 0.69,
+      "buyZoneTop": 88740.0,
+      "buyZoneBottom": 85260.0,
+      "targetPrice": 95700.0,
       "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "RSI 과매도(강력) + 볼린저밴드 하단 근접 + 60일선 지지 + 스토캐스틱 과매도 + 장기 상승 추세 + 적정 PER + 흑자 기업",
-      "score": 125,
-      "rsi": 24.93,
+      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 60일선 지지 + 스토캐스틱 과매도 + 장기 상승 추세 + 적정 PER + 흑자 기업",
+      "score": 105,
+      "rsi": 33.33,
       "history": [
-        {
-          "time": "11-23",
-          "price": 93500.0,
-          "bb_upper": 94911.19,
-          "bb_lower": 65258.81
-        },
         {
           "time": "11-24",
           "price": 95900.0,
@@ -1936,6 +1930,12 @@
           "price": 86400.0,
           "bb_upper": 103442.1,
           "bb_lower": 83607.9
+        },
+        {
+          "time": "12-21",
+          "price": 87000.0,
+          "bb_upper": 103537.67,
+          "bb_lower": 82862.33
         }
       ],
       "news": [
@@ -1961,408 +1961,42 @@
       "financials": {
         "op_margin": 0.13492,
         "rev_growth": -0.105,
-        "per": 13.516789
+        "per": 13.610657
       },
       "sector": "Communication Services",
-      "rvol": 0.29,
+      "rvol": 0.45,
       "scoreInputs": {
-        "bbLower": 83607.89622075004,
-        "ma60": 84775.0,
-        "ma120": 79930.0,
-        "macd": 644.2887962594541,
-        "signal": 1912.1387105306126,
-        "stochK": 3.076923076923077
+        "bbLower": 82862.33254447381,
+        "ma60": 84865.0,
+        "ma120": 80100.83333333333,
+        "macd": 331.02700010186527,
+        "signal": 1595.916368444863,
+        "stochK": 8.88888888888889
       },
-      "quoteAsOf": "2026-12-18",
+      "quoteAsOf": "2026-12-21",
       "timezone": "Asia/Seoul",
       "priceBasis": "unadjusted_close",
       "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-18T08:48:03+00:00",
-      "scoreAsOf": "2026-12-18T08:48:03+00:00",
-      "recommendationId": "KR:041510.KQ:2026-12-18T08:48:03+00:00"
-    },
-    {
-      "id": "033780.KS",
-      "rank": 2,
-      "symbol": "033780",
-      "name": "KT&G",
-      "market": "KR",
-      "currentPrice": 161400.0,
-      "changePercent": 0.37,
-      "buyZoneTop": 164628.0,
-      "buyZoneBottom": 158172.0,
-      "targetPrice": 177540.0,
-      "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "RSI 과매도(강력) + 볼린저밴드 하단 근접 + 스토캐스틱 과매도 + 적정 PER + 흑자 기업",
-      "score": 95,
-      "rsi": 17.62,
-      "history": [
-        {
-          "time": "11-23",
-          "price": 178800.0,
-          "bb_upper": 199575.66,
-          "bb_lower": 169524.34
-        },
-        {
-          "time": "11-24",
-          "price": 183700.0,
-          "bb_upper": 199395.16,
-          "bb_lower": 169404.84
-        },
-        {
-          "time": "11-25",
-          "price": 183200.0,
-          "bb_upper": 199055.44,
-          "bb_lower": 169254.56
-        },
-        {
-          "time": "11-26",
-          "price": 179500.0,
-          "bb_upper": 197890.03,
-          "bb_lower": 169059.97
-        },
-        {
-          "time": "11-27",
-          "price": 176200.0,
-          "bb_upper": 195915.06,
-          "bb_lower": 169034.94
-        },
-        {
-          "time": "11-30",
-          "price": 173900.0,
-          "bb_upper": 194611.04,
-          "bb_lower": 168468.96
-        },
-        {
-          "time": "12-01",
-          "price": 171500.0,
-          "bb_upper": 193173.4,
-          "bb_lower": 167786.6
-        },
-        {
-          "time": "12-02",
-          "price": 170400.0,
-          "bb_upper": 191633.69,
-          "bb_lower": 167166.31
-        },
-        {
-          "time": "12-03",
-          "price": 168800.0,
-          "bb_upper": 189103.29,
-          "bb_lower": 167156.71
-        },
-        {
-          "time": "12-04",
-          "price": 170500.0,
-          "bb_upper": 187137.11,
-          "bb_lower": 167182.89
-        },
-        {
-          "time": "12-07",
-          "price": 170000.0,
-          "bb_upper": 186685.76,
-          "bb_lower": 166394.24
-        },
-        {
-          "time": "12-08",
-          "price": 168000.0,
-          "bb_upper": 186995.56,
-          "bb_lower": 165314.44
-        },
-        {
-          "time": "12-09",
-          "price": 167500.0,
-          "bb_upper": 187320.22,
-          "bb_lower": 164429.78
-        },
-        {
-          "time": "12-10",
-          "price": 167800.0,
-          "bb_upper": 187542.71,
-          "bb_lower": 163847.29
-        },
-        {
-          "time": "12-11",
-          "price": 166200.0,
-          "bb_upper": 187787.44,
-          "bb_lower": 162622.56
-        },
-        {
-          "time": "12-14",
-          "price": 167000.0,
-          "bb_upper": 187301.76,
-          "bb_lower": 161718.24
-        },
-        {
-          "time": "12-15",
-          "price": 164600.0,
-          "bb_upper": 186706.55,
-          "bb_lower": 160603.45
-        },
-        {
-          "time": "12-16",
-          "price": 162000.0,
-          "bb_upper": 186073.99,
-          "bb_lower": 159236.01
-        },
-        {
-          "time": "12-17",
-          "price": 160800.0,
-          "bb_upper": 185145.54,
-          "bb_lower": 157994.46
-        },
-        {
-          "time": "12-18",
-          "price": 161400.0,
-          "bb_upper": 184129.01,
-          "bb_lower": 157050.99
-        }
-      ],
-      "news": [
-        {
-          "title": "유안타증권, KT&G 목표주가↑…\"해외 판매 증가에 호실적\" - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42dlljRm80WjZELTRsVjZPM2ZDQUpUNU9wYUNDQkl1QXRhY2RQNjRKbGI1LWxwWWJhbWJCblROS3B2WHdjZHNQOXdEX2xVRW95cEo5WW1fVzZPVXfSAWBBVV95cUxQQXlqNDVHSWtEYk05dWg2dExPbnVXM040WEJ5NTZZLXBfUWtfZkhLSzRJaDZONnBaVDYxZGxyOUI2dVhQZVFRM25jaHdhVHdyR0d5QVBzSjc5VGx6UTMwM2M?oc=5",
-          "sentiment": "positive",
-          "publisher": "연합뉴스"
-        },
-        {
-          "title": "KT&G, 3600억 규모 자사주 소각 완료...내년부터 4년 간 '5조원' 주주환원 - 인포스탁데일리",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ0V0bG1uSk1GS3pYby1MMm44TTBILV80MDFRVmxnQmVPTEFZblVIbkk3S1Q1b2tiZ1VXcndJeVhJQlNsT2lBX3E2M2R0VzEyYUZjTVZzX3FiNkUtTWJGcllsSzdZVzB2OWExdzBRMkNNSThQcnc?oc=5",
-          "sentiment": "neutral",
-          "publisher": "인포스탁데일리"
-        },
-        {
-          "title": "\"KT&G, 변동성 장세서 투자 매력 높아져\"…증권가, 목표가 상향 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YLWVYY2I0Z0dyZHFkZWNTMVRIdWpPb2VkcTFyRDNvR1hBajV0NWJVdmZ0WnY1RzdQU2hna2ZsZ2pHQ1dobVZDTDcwTmhfZGY5SHc?oc=5",
-          "sentiment": "neutral",
-          "publisher": "매일경제 마켓"
-        }
-      ],
-      "financials": {
-        "op_margin": 0.22094999,
-        "rev_growth": 0.043,
-        "per": 11.883803
-      },
-      "sector": "Consumer Defensive",
-      "rvol": 1.15,
-      "scoreInputs": {
-        "bbLower": 157050.98814147612,
-        "ma60": 179425.0,
-        "ma120": 177566.66666666666,
-        "macd": -4981.339037967555,
-        "signal": -4297.992720093047,
-        "stochK": 15.483870967741936
-      },
-      "quoteAsOf": "2026-12-18",
-      "timezone": "Asia/Seoul",
-      "priceBasis": "unadjusted_close",
-      "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-18T08:48:03+00:00",
-      "scoreAsOf": "2026-12-18T08:48:03+00:00",
-      "recommendationId": "KR:033780.KS:2026-12-18T08:48:03+00:00"
-    },
-    {
-      "id": "035420.KS",
-      "rank": 3,
-      "symbol": "035420",
-      "name": "NAVER",
-      "market": "KR",
-      "currentPrice": 150900.0,
-      "changePercent": 1.14,
-      "buyZoneTop": 153918.0,
-      "buyZoneBottom": 147882.0,
-      "targetPrice": 165990.0,
-      "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 거래량 폭발(2.6배) + 스토캐스틱 과매도 + 적정 PER + 흑자 기업",
-      "score": 95,
-      "rsi": 32.55,
-      "history": [
-        {
-          "time": "11-23",
-          "price": 150000.0,
-          "bb_upper": 197048.47,
-          "bb_lower": 154111.53
-        },
-        {
-          "time": "11-24",
-          "price": 156100.0,
-          "bb_upper": 197842.22,
-          "bb_lower": 151497.78
-        },
-        {
-          "time": "11-25",
-          "price": 159000.0,
-          "bb_upper": 197855.29,
-          "bb_lower": 149584.71
-        },
-        {
-          "time": "11-26",
-          "price": 160200.0,
-          "bb_upper": 197853.18,
-          "bb_lower": 148116.82
-        },
-        {
-          "time": "11-27",
-          "price": 163400.0,
-          "bb_upper": 197775.6,
-          "bb_lower": 147304.4
-        },
-        {
-          "time": "11-30",
-          "price": 164200.0,
-          "bb_upper": 197444.41,
-          "bb_lower": 146515.59
-        },
-        {
-          "time": "12-01",
-          "price": 164600.0,
-          "bb_upper": 197408.18,
-          "bb_lower": 146111.82
-        },
-        {
-          "time": "12-02",
-          "price": 166200.0,
-          "bb_upper": 197296.65,
-          "bb_lower": 145763.35
-        },
-        {
-          "time": "12-03",
-          "price": 169600.0,
-          "bb_upper": 195757.15,
-          "bb_lower": 145772.85
-        },
-        {
-          "time": "12-04",
-          "price": 162200.0,
-          "bb_upper": 192865.62,
-          "bb_lower": 145864.38
-        },
-        {
-          "time": "12-07",
-          "price": 161300.0,
-          "bb_upper": 190272.95,
-          "bb_lower": 145877.05
-        },
-        {
-          "time": "12-08",
-          "price": 162900.0,
-          "bb_upper": 185492.46,
-          "bb_lower": 147647.54
-        },
-        {
-          "time": "12-09",
-          "price": 163700.0,
-          "bb_upper": 178753.21,
-          "bb_lower": 151326.79
-        },
-        {
-          "time": "12-10",
-          "price": 164500.0,
-          "bb_upper": 175392.26,
-          "bb_lower": 152957.74
-        },
-        {
-          "time": "12-11",
-          "price": 159000.0,
-          "bb_upper": 174221.74,
-          "bb_lower": 152778.26
-        },
-        {
-          "time": "12-14",
-          "price": 159600.0,
-          "bb_upper": 172719.02,
-          "bb_lower": 152950.98
-        },
-        {
-          "time": "12-15",
-          "price": 155900.0,
-          "bb_upper": 171872.6,
-          "bb_lower": 152387.4
-        },
-        {
-          "time": "12-16",
-          "price": 147700.0,
-          "bb_upper": 171923.66,
-          "bb_lower": 150076.34
-        },
-        {
-          "time": "12-17",
-          "price": 149200.0,
-          "bb_upper": 171602.72,
-          "bb_lower": 148487.28
-        },
-        {
-          "time": "12-18",
-          "price": 150900.0,
-          "bb_upper": 171735.93,
-          "bb_lower": 147284.07
-        }
-      ],
-      "news": [
-        {
-          "title": "40만원 간다더니 14만원대…네이버의 반전 카드는[종목e슈] - 이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR3Q1bEgyNkVJekJGZXBOWTg0dWFMdHFuRnc0b1ZQVXlxOGNBY1M3emU0bFJ0cnhuSlFxamY4SU9IRW5qRTRRSDZwU2lKa3MyUzVGQVdfejVMcEk2R3hYeDJyMmt4WnhUNW9ZNGoxYy1CYms0TzNDSWQwUFdxUFVDag?oc=5",
-          "sentiment": "neutral",
-          "publisher": "이데일리"
-        },
-        {
-          "title": "하나證 “네이버, ‘버드’ 흥행이 관건”…목표가 26만 원↓[줍줍리포트] - 서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0QnRZbGJhUXBZRGtjWVlvd2ZXQWlMMG95blRIdHdoM0hGeDZ1QXpWZVFwS1c5bkZLT0RZWllpN2t5eVB1dEk5anAyeGQ3S1NQb2fSAVNBVV95cUxOR2ZRSWpyUzVOcjBiMFgzNWJ5VXhDQk8zSFpoZTI3RWZSTEc1WlBPOUM5ZC1WNmw0MGp0OUI4LWJJV2REcUVEYThyOUhpNHlTc29tQQ?oc=5",
-          "sentiment": "neutral",
-          "publisher": "서울경제"
-        },
-        {
-          "title": "NAVER 035420 경쟁사·관련 기업 | 리틀빗 - 데일리바이트(DAILY BYTE)",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMU44bkVpZG9LTDUzVDRHaUtTY1k4UzBHVDFQNDJkVDBrWVNCX05TMm45MU8xM21UTnpaWmdQQU1faEh6WVhHWEt2REkwVDVXVkowaVVEZFJrcHpxelNqc3drR2k5M3BWbFFVSm9SQWdETUE2?oc=5",
-          "sentiment": "neutral",
-          "publisher": "데일리바이트(DAILY BYTE)"
-        }
-      ],
-      "financials": {
-        "op_margin": 0.15973,
-        "rev_growth": 0.107,
-        "per": 11.581736
-      },
-      "sector": "Communication Services",
-      "rvol": 2.57,
-      "scoreInputs": {
-        "bbLower": 147284.0741390311,
-        "ma60": 173951.66666666666,
-        "ma120": 190601.66666666666,
-        "macd": -5623.442553402972,
-        "signal": -4827.599140092236,
-        "stochK": 18.681318681318682
-      },
-      "quoteAsOf": "2026-12-18",
-      "timezone": "Asia/Seoul",
-      "priceBasis": "unadjusted_close",
-      "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-18T08:48:03+00:00",
-      "scoreAsOf": "2026-12-18T08:48:03+00:00",
-      "recommendationId": "KR:035420.KS:2026-12-18T08:48:03+00:00"
+      "generatedAt": "2026-12-21T08:48:03+00:00",
+      "scoreAsOf": "2026-12-21T08:48:03+00:00",
+      "recommendationId": "KR:041510.KQ:2026-12-21T08:48:03+00:00"
     },
     {
       "id": "068270.KS",
-      "rank": 4,
+      "rank": 2,
       "symbol": "068270",
       "name": "Celltrion",
       "market": "KR",
-      "currentPrice": 211500.0,
-      "changePercent": -0.94,
-      "buyZoneTop": 215730.0,
-      "buyZoneBottom": 207270.0,
-      "targetPrice": 232650.0,
+      "currentPrice": 207500.0,
+      "changePercent": -1.89,
+      "buyZoneTop": 211650.0,
+      "buyZoneBottom": 203350.0,
+      "targetPrice": 228250.0,
       "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 60일선 지지 + 거래량 증가 + 장기 상승 추세 + 흑자 기업",
-      "score": 95,
-      "rsi": 37.8,
+      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 60일선 지지 + 스토캐스틱 과매도 + 장기 상승 추세 + 흑자 기업",
+      "score": 100,
+      "rsi": 32.95,
       "history": [
-        {
-          "time": "11-23",
-          "price": 202000.0,
-          "bb_upper": 223901.95,
-          "bb_lower": 183668.05
-        },
         {
           "time": "11-24",
           "price": 209000.0,
@@ -2476,6 +2110,12 @@
           "price": 211500.0,
           "bb_upper": 228375.16,
           "bb_lower": 206024.84
+        },
+        {
+          "time": "12-21",
+          "price": 207500.0,
+          "bb_upper": 227259.39,
+          "bb_lower": 207690.61
         }
       ],
       "news": [
@@ -2492,57 +2132,231 @@
           "publisher": "네이버 프리미엄콘텐츠"
         },
         {
-          "title": "[특징주] 셀트리온, 유럽 허쥬마 SC 판매 승인 권고에 강세 - 재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tamVpZXh3YzREVTJMNDFGWTQzTk4zYTFKR3lBcFJ1Y1o1RjBaR1pjandyT2ZwRWMwQk1pWlhncmtzVTZvenp0cVduMA?oc=5",
+          "title": "씽크풀 : [SBS Biz]\"적정 주가요? 7만전자·20만닉스\"...침묵 흐른 방송 '화제'삼바..? - ThinkPool",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TamEycEg1SGNicG1meS1mTkF2dWRaZDJ6MnZJNFdCdmZtM2tvbG1IeTIwaVlWcUhQM21yYjZ6cjg0c290S2NrZkhfd1htN3JSY0MtLXN4enNqUXVwMGZ2U21CX2ItZUdo?oc=5",
           "sentiment": "neutral",
-          "publisher": "재경일보"
+          "publisher": "ThinkPool"
         }
       ],
       "financials": {
         "op_margin": 0.32516998,
         "rev_growth": 0.531,
-        "per": 26.521553
+        "per": 26.019964
       },
       "sector": "Healthcare",
-      "rvol": 1.35,
+      "rvol": 1.0,
       "scoreInputs": {
-        "bbLower": 206024.8395749164,
-        "ma60": 201801.66666666666,
-        "ma120": 192877.5,
-        "macd": 2235.368383353227,
-        "signal": 4026.131836771977,
-        "stochK": 25.581395348837212
+        "bbLower": 207690.61394228664,
+        "ma60": 202285.0,
+        "ma120": 193224.16666666666,
+        "macd": 1367.6465358815622,
+        "signal": 3494.4347765938946,
+        "stochK": 11.11111111111111
       },
-      "quoteAsOf": "2026-12-18",
+      "quoteAsOf": "2026-12-21",
       "timezone": "Asia/Seoul",
       "priceBasis": "unadjusted_close",
       "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-18T08:48:03+00:00",
-      "scoreAsOf": "2026-12-18T08:48:03+00:00",
-      "recommendationId": "KR:068270.KS:2026-12-18T08:48:03+00:00"
+      "generatedAt": "2026-12-21T08:48:03+00:00",
+      "scoreAsOf": "2026-12-21T08:48:03+00:00",
+      "recommendationId": "KR:068270.KS:2026-12-21T08:48:03+00:00"
     },
     {
-      "id": "214450.KQ",
-      "rank": 5,
-      "symbol": "214450",
-      "name": "PharmaResearch",
+      "id": "033780.KS",
+      "rank": 3,
+      "symbol": "033780",
+      "name": "KT&G",
       "market": "KR",
-      "currentPrice": 230000.0,
-      "changePercent": -0.65,
-      "buyZoneTop": 234600.0,
-      "buyZoneBottom": 225400.0,
-      "targetPrice": 253000.0,
+      "currentPrice": 160200.0,
+      "changePercent": -0.74,
+      "buyZoneTop": 163404.0,
+      "buyZoneBottom": 156996.0,
+      "targetPrice": 176220.0,
       "targetMethod": "reference_close_plus_10_percent",
       "aiReason": "RSI 과매도(강력) + 볼린저밴드 하단 근접 + 스토캐스틱 과매도 + 적정 PER + 흑자 기업",
       "score": 95,
-      "rsi": 25.64,
+      "rsi": 18.78,
       "history": [
         {
-          "time": "11-23",
-          "price": 273500.0,
-          "bb_upper": 283388.26,
-          "bb_lower": 202511.74
+          "time": "11-24",
+          "price": 183700.0,
+          "bb_upper": 199395.16,
+          "bb_lower": 169404.84
         },
+        {
+          "time": "11-25",
+          "price": 183200.0,
+          "bb_upper": 199055.44,
+          "bb_lower": 169254.56
+        },
+        {
+          "time": "11-26",
+          "price": 179500.0,
+          "bb_upper": 197890.03,
+          "bb_lower": 169059.97
+        },
+        {
+          "time": "11-27",
+          "price": 176200.0,
+          "bb_upper": 195915.06,
+          "bb_lower": 169034.94
+        },
+        {
+          "time": "11-30",
+          "price": 173900.0,
+          "bb_upper": 194611.04,
+          "bb_lower": 168468.96
+        },
+        {
+          "time": "12-01",
+          "price": 171500.0,
+          "bb_upper": 193173.4,
+          "bb_lower": 167786.6
+        },
+        {
+          "time": "12-02",
+          "price": 170400.0,
+          "bb_upper": 191633.69,
+          "bb_lower": 167166.31
+        },
+        {
+          "time": "12-03",
+          "price": 168800.0,
+          "bb_upper": 189103.29,
+          "bb_lower": 167156.71
+        },
+        {
+          "time": "12-04",
+          "price": 170500.0,
+          "bb_upper": 187137.11,
+          "bb_lower": 167182.89
+        },
+        {
+          "time": "12-07",
+          "price": 170000.0,
+          "bb_upper": 186685.76,
+          "bb_lower": 166394.24
+        },
+        {
+          "time": "12-08",
+          "price": 168000.0,
+          "bb_upper": 186995.56,
+          "bb_lower": 165314.44
+        },
+        {
+          "time": "12-09",
+          "price": 167500.0,
+          "bb_upper": 187320.22,
+          "bb_lower": 164429.78
+        },
+        {
+          "time": "12-10",
+          "price": 167800.0,
+          "bb_upper": 187542.71,
+          "bb_lower": 163847.29
+        },
+        {
+          "time": "12-11",
+          "price": 166200.0,
+          "bb_upper": 187787.44,
+          "bb_lower": 162622.56
+        },
+        {
+          "time": "12-14",
+          "price": 167000.0,
+          "bb_upper": 187301.76,
+          "bb_lower": 161718.24
+        },
+        {
+          "time": "12-15",
+          "price": 164600.0,
+          "bb_upper": 186706.55,
+          "bb_lower": 160603.45
+        },
+        {
+          "time": "12-16",
+          "price": 162000.0,
+          "bb_upper": 186073.99,
+          "bb_lower": 159236.01
+        },
+        {
+          "time": "12-17",
+          "price": 160800.0,
+          "bb_upper": 185145.54,
+          "bb_lower": 157994.46
+        },
+        {
+          "time": "12-18",
+          "price": 161400.0,
+          "bb_upper": 184129.01,
+          "bb_lower": 157050.99
+        },
+        {
+          "time": "12-21",
+          "price": 160200.0,
+          "bb_upper": 183378.59,
+          "bb_lower": 155941.41
+        }
+      ],
+      "news": [
+        {
+          "title": "AI주식상승확률분석 : KT&G (033780) 주가 전망과 상승확률 분석 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51TmI4LW4wT3BlWGE4V0tHQjM3SFdHTTlJUnFuUERwLWFnVlNZRFJ1eGJOcXlnUEQ0dFd2TnI2UDZCMC0wQkROYVpVVC13NFg3ZEt3V29fQXJ2bWtmSllYeg?oc=5",
+          "sentiment": "positive",
+          "publisher": "Investing.com 한국어"
+        },
+        {
+          "title": "유안타증권, KT&G 목표주가↑…\"해외 판매 증가에 호실적\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42dlljRm80WjZELTRsVjZPM2ZDQUpUNU9wYUNDQkl1QXRhY2RQNjRKbGI1LWxwWWJhbWJCblROS3B2WHdjZHNQOXdEX2xVRW95cEo5WW1fVzZPVXfSAWBBVV95cUxQQXlqNDVHSWtEYk05dWg2dExPbnVXM040WEJ5NTZZLXBfUWtfZkhLSzRJaDZONnBaVDYxZGxyOUI2dVhQZVFRM25jaHdhVHdyR0d5QVBzSjc5VGx6UTMwM2M?oc=5",
+          "sentiment": "positive",
+          "publisher": "연합뉴스"
+        },
+        {
+          "title": "KT&G, 3600억 규모 자사주 소각 완료...내년부터 4년 간 '5조원' 주주환원 - 인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQ0V0bG1uSk1GS3pYby1MMm44TTBILV80MDFRVmxnQmVPTEFZblVIbkk3S1Q1b2tiZ1VXcndJeVhJQlNsT2lBX3E2M2R0VzEyYUZjTVZzX3FiNkUtTWJGcllsSzdZVzB2OWExdzBRMkNNSThQcnc?oc=5",
+          "sentiment": "neutral",
+          "publisher": "인포스탁데일리"
+        }
+      ],
+      "financials": {
+        "op_margin": 0.22094999,
+        "rev_growth": 0.043,
+        "per": 11.795447
+      },
+      "sector": "Consumer Defensive",
+      "rvol": 0.86,
+      "scoreInputs": {
+        "bbLower": 155941.41483434403,
+        "ma60": 179140.0,
+        "ma120": 177506.66666666666,
+        "macd": -5093.792636531376,
+        "signal": -4457.152703380713,
+        "stochK": 9.448818897637794
+      },
+      "quoteAsOf": "2026-12-21",
+      "timezone": "Asia/Seoul",
+      "priceBasis": "unadjusted_close",
+      "analysisMethod": "rules_v1",
+      "generatedAt": "2026-12-21T08:48:03+00:00",
+      "scoreAsOf": "2026-12-21T08:48:03+00:00",
+      "recommendationId": "KR:033780.KS:2026-12-21T08:48:03+00:00"
+    },
+    {
+      "id": "214450.KQ",
+      "rank": 4,
+      "symbol": "214450",
+      "name": "PharmaResearch",
+      "market": "KR",
+      "currentPrice": 231500.0,
+      "changePercent": 0.65,
+      "buyZoneTop": 236130.0,
+      "buyZoneBottom": 226870.0,
+      "targetPrice": 254650.0,
+      "targetMethod": "reference_close_plus_10_percent",
+      "aiReason": "RSI 과매도(강력) + 볼린저밴드 하단 근접 + 스토캐스틱 과매도 + 적정 PER + 흑자 기업",
+      "score": 95,
+      "rsi": 29.94,
+      "history": [
         {
           "time": "11-24",
           "price": 264500.0,
@@ -2656,6 +2470,12 @@
           "price": 230000.0,
           "bb_upper": 288472.81,
           "bb_lower": 228377.19
+        },
+        {
+          "time": "12-21",
+          "price": 231500.0,
+          "bb_upper": 287774.67,
+          "bb_lower": 224875.33
         }
       ],
       "news": [
@@ -2681,48 +2501,42 @@
       "financials": {
         "op_margin": 0.37074003,
         "rev_growth": 0.267,
-        "per": 10.839164
+        "per": 10.909854
       },
       "sector": "Healthcare",
-      "rvol": 0.53,
+      "rvol": 0.56,
       "scoreInputs": {
-        "bbLower": 228377.18722383308,
-        "ma60": 263233.3333333333,
-        "ma120": 315675.0,
-        "macd": -6816.155169795937,
-        "signal": -3647.0501181204904,
-        "stochK": 5.3097345132743365
+        "bbLower": 224875.3326099067,
+        "ma60": 261691.66666666666,
+        "ma120": 314904.1666666667,
+        "macd": -7562.84945932671,
+        "signal": -4430.209986361735,
+        "stochK": 9.574468085106384
       },
-      "quoteAsOf": "2026-12-18",
+      "quoteAsOf": "2026-12-21",
       "timezone": "Asia/Seoul",
       "priceBasis": "unadjusted_close",
       "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-18T08:48:03+00:00",
-      "scoreAsOf": "2026-12-18T08:48:03+00:00",
-      "recommendationId": "KR:214450.KQ:2026-12-18T08:48:03+00:00"
+      "generatedAt": "2026-12-21T08:48:03+00:00",
+      "scoreAsOf": "2026-12-21T08:48:03+00:00",
+      "recommendationId": "KR:214450.KQ:2026-12-21T08:48:03+00:00"
     },
     {
       "id": "068760.KQ",
-      "rank": 6,
+      "rank": 5,
       "symbol": "068760",
       "name": "Celltrionph",
       "market": "KR",
-      "currentPrice": 40900.0,
-      "changePercent": 1.49,
-      "buyZoneTop": 41718.0,
-      "buyZoneBottom": 40082.0,
-      "targetPrice": 44990.0,
+      "currentPrice": 40450.0,
+      "changePercent": -1.1,
+      "buyZoneTop": 41259.0,
+      "buyZoneBottom": 39641.0,
+      "targetPrice": 44495.0,
       "targetMethod": "reference_close_plus_10_percent",
       "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 60일선 지지 + 장기 상승 추세 + 흑자 기업",
       "score": 85,
-      "rsi": 36.04,
+      "rsi": 39.23,
       "history": [
-        {
-          "time": "11-23",
-          "price": 38900.0,
-          "bb_upper": 42716.22,
-          "bb_lower": 35583.78
-        },
         {
           "time": "11-24",
           "price": 40000.0,
@@ -2836,9 +2650,21 @@
           "price": 40900.0,
           "bb_upper": 43459.07,
           "bb_lower": 39040.93
+        },
+        {
+          "time": "12-21",
+          "price": 40450.0,
+          "bb_upper": 43283.72,
+          "bb_lower": 39371.28
         }
       ],
       "news": [
+        {
+          "title": "셀트리온제약, 주가와 거래량 모두 강세... 최근 5거래일 최고 거래량 돌파 - 조세금융신문",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jQjZOd0dmQlVmeEZoR2VmZDF0ckM1aFNHT2x0Sk1SdktIY1VpRjVDZE5xd3NSNkxFel82MGNUYW1wTC1nYWNzc3d6Y0RFZHpRSGtiVk81Ylo3Ynkta0lrbHRQSQ?oc=5",
+          "sentiment": "positive",
+          "publisher": "조세금융신문"
+        },
         {
           "title": "'셀트리온 3형제' 주가, 막내가 둘째 앞지를까 - 서울경제",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qTFgwNFM0OVhSQUNhMjFNS2RMM3FXampwTEUtZWNFbjVnWE5rdW1kXzhZMTNKVmZscUhUdl9lU0JpT3pYclBkRVlCUUtvSUd0eWZF0gFTQVVfeXFMT0FFM0xER1lBT0hQZHlYM1VFc2ozVUZmdTNjczJzUGphRUsyU3J0eHc0RW5GRURvd09lVmlwRllVUkd5NGN2b0xyRXAzM0hPdDE1NXM?oc=5",
@@ -2850,12 +2676,6 @@
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb0hOYjRYVGxqeTVHTEgzYjZNTGRmalJ5Mm1kNVRudThmTGVoc1ZtWi1QbXc3R1czV3A0aElvbHNaUWUxZXpxekRVMzZpWVR5REJ6OVBuSDRoZWllZkZ3SjlCcHpPMTh4bVFmSVNETUh1XzI1b2UtdlozYUI4eHB5czFqOA?oc=5",
           "sentiment": "neutral",
           "publisher": "팜이데일리"
-        },
-        {
-          "title": "[특징주] 셀트리온제약 138,500원, 9일 9시 25분 장시작 대비 9.92% 상승 - 글로벌경제신문",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lOXZWR1ZEdllYWWNTdmJjMXh6dmdmQ0pGWkVYOGJ2YWx2Wk5TY0RSeEo2dVVSLXlWazllMEs0SzE2TGJHQl9idXVuRUxRWURiY1JfOHJhYzN1VE4yTFJRaXJXS05nbFJTUjZaUtIBcEFVX3lxTE0zcFNEeGhpcnZaaHc2WVlRTHRIb3VBYVoxTmlJOTRZVXV0M0xuWm9UYVZuekFjcTVnbVNraHlRVjlUaTNacnBrcmZpLU93cmlBMnloRkE5ZThJR2dBX2d5YUhMbDZSMHQ1a3NPSkY3U2g?oc=5",
-          "sentiment": "positive",
-          "publisher": "글로벌경제신문"
         }
       ],
       "financials": {
@@ -2864,225 +2684,219 @@
         "per": null
       },
       "sector": "Healthcare",
-      "rvol": 0.86,
+      "rvol": 0.75,
       "scoreInputs": {
-        "bbLower": 39040.927796564385,
-        "ma60": 39661.666666666664,
-        "ma120": 40344.166666666664,
-        "macd": 202.29867975577508,
-        "signal": 384.27795759906576,
-        "stochK": 31.11111111111111
+        "bbLower": 39371.27511787004,
+        "ma60": 39689.166666666664,
+        "ma120": 40353.333333333336,
+        "macd": 140.33115666071535,
+        "signal": 335.4885974113957,
+        "stochK": 28.78787878787879
       },
-      "quoteAsOf": "2026-12-18",
+      "quoteAsOf": "2026-12-21",
       "timezone": "Asia/Seoul",
       "priceBasis": "unadjusted_close",
       "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-18T08:48:03+00:00",
-      "scoreAsOf": "2026-12-18T08:48:03+00:00",
-      "recommendationId": "KR:068760.KQ:2026-12-18T08:48:03+00:00"
+      "generatedAt": "2026-12-21T08:48:03+00:00",
+      "scoreAsOf": "2026-12-21T08:48:03+00:00",
+      "recommendationId": "KR:068760.KQ:2026-12-21T08:48:03+00:00"
     },
     {
-      "id": "086790.KS",
-      "rank": 7,
-      "symbol": "086790",
-      "name": "HANAFINANCIALGR",
+      "id": "003670.KS",
+      "rank": 6,
+      "symbol": "003670",
+      "name": "POSCO FUTURE M",
       "market": "KR",
-      "currentPrice": 109600.0,
-      "changePercent": 2.53,
-      "buyZoneTop": 111792.0,
-      "buyZoneBottom": 107408.0,
-      "targetPrice": 120560.0,
+      "currentPrice": 175800.0,
+      "changePercent": -4.09,
+      "buyZoneTop": 179316.0,
+      "buyZoneBottom": 172284.0,
+      "targetPrice": 193380.0,
       "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 거래량 폭발(1.7배) + 적정 PER + 흑자 기업",
-      "score": 80,
-      "rsi": 37.36,
+      "aiReason": "단기 과매도 + 60일선 지지 + 거래량 폭발(1.7배) + 장기 상승 추세 + 흑자 기업",
+      "score": 75,
+      "rsi": 43.69,
       "history": [
         {
-          "time": "11-23",
-          "price": 117300.0,
-          "bb_upper": 127482.03,
-          "bb_lower": 112477.97
-        },
-        {
           "time": "11-24",
-          "price": 123100.0,
-          "bb_upper": 127392.76,
-          "bb_lower": 113547.24
+          "price": 170400.0,
+          "bb_upper": 182208.61,
+          "bb_lower": 151731.39
         },
         {
           "time": "11-25",
-          "price": 120900.0,
-          "bb_upper": 127231.23,
-          "bb_lower": 114268.77
+          "price": 163700.0,
+          "bb_upper": 181987.35,
+          "bb_lower": 151432.65
         },
         {
           "time": "11-26",
-          "price": 119200.0,
-          "bb_upper": 127227.1,
-          "bb_lower": 114222.9
+          "price": 163200.0,
+          "bb_upper": 181952.09,
+          "bb_lower": 151697.91
         },
         {
           "time": "11-27",
-          "price": 118200.0,
-          "bb_upper": 127209.49,
-          "bb_lower": 114010.51
+          "price": 175200.0,
+          "bb_upper": 182877.69,
+          "bb_lower": 152082.31
         },
         {
           "time": "11-30",
-          "price": 118600.0,
-          "bb_upper": 127182.83,
-          "bb_lower": 114127.17
+          "price": 182800.0,
+          "bb_upper": 185028.53,
+          "bb_lower": 151321.47
         },
         {
           "time": "12-01",
-          "price": 121100.0,
-          "bb_upper": 127071.28,
-          "bb_lower": 114738.72
+          "price": 185700.0,
+          "bb_upper": 187697.51,
+          "bb_lower": 150852.49
         },
         {
           "time": "12-02",
-          "price": 120800.0,
-          "bb_upper": 126991.97,
-          "bb_lower": 115188.03
+          "price": 184500.0,
+          "bb_upper": 188328.08,
+          "bb_lower": 150531.92
         },
         {
           "time": "12-03",
-          "price": 121900.0,
-          "bb_upper": 127056.09,
-          "bb_lower": 115233.91
+          "price": 190000.0,
+          "bb_upper": 191121.18,
+          "bb_lower": 149268.82
         },
         {
           "time": "12-04",
-          "price": 124000.0,
-          "bb_upper": 127313.11,
-          "bb_lower": 115546.89
+          "price": 178500.0,
+          "bb_upper": 191878.33,
+          "bb_lower": 150181.67
         },
         {
           "time": "12-07",
-          "price": 123600.0,
-          "bb_upper": 127175.35,
-          "bb_lower": 116444.65
+          "price": 172500.0,
+          "bb_upper": 191157.51,
+          "bb_lower": 152782.49
         },
         {
           "time": "12-08",
-          "price": 126600.0,
-          "bb_upper": 127739.19,
-          "bb_lower": 116700.81
+          "price": 188000.0,
+          "bb_upper": 193330.79,
+          "bb_lower": 152509.21
         },
         {
           "time": "12-09",
-          "price": 126700.0,
-          "bb_upper": 128319.06,
-          "bb_lower": 116780.94
+          "price": 184200.0,
+          "bb_upper": 194186.04,
+          "bb_lower": 152313.96
         },
         {
           "time": "12-10",
-          "price": 125500.0,
-          "bb_upper": 128628.06,
-          "bb_lower": 116971.94
+          "price": 188400.0,
+          "bb_upper": 195951.26,
+          "bb_lower": 151938.74
         },
         {
           "time": "12-11",
-          "price": 114000.0,
-          "bb_upper": 129227.34,
-          "bb_lower": 115312.66
+          "price": 181000.0,
+          "bb_upper": 196561.04,
+          "bb_lower": 152108.96
         },
         {
           "time": "12-14",
-          "price": 114500.0,
-          "bb_upper": 129084.8,
-          "bb_lower": 114225.2
+          "price": 186400.0,
+          "bb_upper": 197909.71,
+          "bb_lower": 152360.29
         },
         {
           "time": "12-15",
-          "price": 105600.0,
-          "bb_upper": 130827.25,
-          "bb_lower": 110532.75
+          "price": 181900.0,
+          "bb_upper": 198457.64,
+          "bb_lower": 153432.36
         },
         {
           "time": "12-16",
-          "price": 106300.0,
-          "bb_upper": 131639.07,
-          "bb_lower": 107930.93
+          "price": 185600.0,
+          "bb_upper": 199326.16,
+          "bb_lower": 154513.84
         },
         {
           "time": "12-17",
-          "price": 106900.0,
-          "bb_upper": 131929.78,
-          "bb_lower": 105940.22
+          "price": 184100.0,
+          "bb_upper": 199832.64,
+          "bb_lower": 155817.36
         },
         {
           "time": "12-18",
-          "price": 109600.0,
-          "bb_upper": 131631.48,
-          "bb_lower": 104808.52
+          "price": 183300.0,
+          "bb_upper": 199361.71,
+          "bb_lower": 158668.29
+        },
+        {
+          "time": "12-21",
+          "price": 175800.0,
+          "bb_upper": 195855.73,
+          "bb_lower": 164664.27
         }
       ],
       "news": [
         {
-          "title": "삼성전자우로 몰린 주식 초고수…하이닉스는 이틀째 매도[주식 초고수는 지금] - 서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTaGUwUFAtcVRiT3lJeFVRbWRZVVJnUnh0Z2NtRWV4a3lRQkFYT3JLQ09lWVZNeDQ2LWRNTXBzbzVxQkRmY0RaSGZzY0Vpa1lFOHpV0gFTQVVfeXFMUFNoZTBQUC1xVGJPeUl4VVFtZFlVUmdSeHRnY21FZXhreVFCQVhPcktDT2VZVk14NDYtZE1NcHNvNXFCRGZjRFpIZnNjRWlrWUU4elU?oc=5",
+          "title": "[마감분석] 포스코퓨처엠, 3.82% 하락한 17만 6,300원에 장 마감 - 재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Td0N3dU53VTdRWGVGRjJxUjdvSGRvN1BwbEIyWmgwdEU1cWVwLS14MVV3azJvR1hMRjlJVENLX3VPMi1RU0NZaE9mUQ?oc=5",
           "sentiment": "negative",
-          "publisher": "서울경제"
+          "publisher": "재경일보"
         },
         {
-          "title": "[특징주] 은행주, 장중 급락세 딛고 상승 마감(종합) - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLWUgzOTZfQ2dOUm9JOWdaT3pNZWZzOFJJNlNVdy1Gb0FsNERReGstR1g0dVBjZlozd1NybDhYNjFraXJrSlRTOUlYRnlCQ2dFaEhpdFhzdTRlbmVSX2F6V9IBYEFVX3lxTFBLWUgzOTZfQ2dOUm9JOWdaT3pNZWZzOFJJNlNVdy1Gb0FsNERReGstR1g0dVBjZlozd1NybDhYNjFraXJrSlRTOUlYRnlCQ2dFaEhpdFhzdTRlbmVSX2F6Vw?oc=5",
-          "sentiment": "neutral",
-          "publisher": "연합뉴스"
-        },
-        {
-          "title": "하나금융지주(086790) 12월 1주차 리포트 - 데일리바이트",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OSXotX2dEbXRPa3o2UDhhdmtKLS1xR0QzNGp2UU1SVzQ1UldCUk5Jd1EtbnJWcGhFZHB1ZDUzMnhNYkVROGdxOGQ2WFoxeklWZ0ROTGRpcUk4cHJ0TWNLNGo5ZVRRTnN5cEJQaEVsRFZQaE5KSVJBclVsMG13MXc?oc=5",
+          "title": "포스코퓨처엠(003670) 11월 4주차 리포트 - 데일리바이트",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBscXh2QTdjeGdHSDJhVy13ZzUxU0puaFJkMHNQUXlxTVg3aS1SUFhGX1hmZFhxbVhWLVVPSU00bGJybkZHcjM1MTJNTk1lTnNVYTUwM25MT1FuWHFBb2h0Ukk5dHRLYlUzZGpFOGNyLWVic283NWx2RV9Uay1ycWs?oc=5",
           "sentiment": "neutral",
           "publisher": "데일리바이트"
+        },
+        {
+          "title": "IBK증권, 포스코퓨처엠 목표가↑…\"4분기 LFP 출하 시작\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UWkxJS2RoaUhxRi1ZUkJtdDU2RkY3OGZsQTF5U3FnQ2I4b0xTemNxcFdKZWF1ZThna0hKbklweU9zS2daV0dYU1lKZjZwN1ljV000OGwyY3BtZDDSAWBBVV95cUxOZ1FHUWt2VVRTa3FSMzUtLThDZzBfWHVRNy1zVzdLblBNcjBFb01yc0JVNTZqaXZQR2w1bXFxTUtwWVBXb09pNnpFOUdDWmluV0dmSHVuZ0xhRkhwMnlGQ2M?oc=5",
+          "sentiment": "neutral",
+          "publisher": "연합뉴스"
         }
       ],
       "financials": {
-        "op_margin": 0.48883998,
-        "rev_growth": 0.123,
-        "per": 6.2058334
+        "op_margin": 0.019270001,
+        "rev_growth": -0.046,
+        "per": 181.33246
       },
-      "sector": "Financial Services",
+      "sector": "Industrials",
       "rvol": 1.72,
       "scoreInputs": {
-        "bbLower": 104808.5202354966,
-        "ma60": 121448.33333333333,
-        "ma120": 125825.0,
-        "macd": -3355.9269994550414,
-        "signal": -1674.6379628225764,
-        "stochK": 32.40418118466899
+        "bbLower": 164664.26509046732,
+        "ma60": 175503.33333333334,
+        "ma120": 169502.5,
+        "macd": 2758.6655971166037,
+        "signal": 3277.7201106571933,
+        "stochK": 26.80851063829787
       },
-      "quoteAsOf": "2026-12-18",
+      "quoteAsOf": "2026-12-21",
       "timezone": "Asia/Seoul",
       "priceBasis": "unadjusted_close",
       "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-18T08:48:03+00:00",
-      "scoreAsOf": "2026-12-18T08:48:03+00:00",
-      "recommendationId": "KR:086790.KS:2026-12-18T08:48:03+00:00"
+      "generatedAt": "2026-12-21T08:48:03+00:00",
+      "scoreAsOf": "2026-12-21T08:48:03+00:00",
+      "recommendationId": "KR:003670.KS:2026-12-21T08:48:03+00:00"
     },
     {
       "id": "145020.KQ",
-      "rank": 8,
+      "rank": 7,
       "symbol": "145020",
       "name": "Hugel",
       "market": "KR",
-      "currentPrice": 201500.0,
-      "changePercent": -0.49,
-      "buyZoneTop": 205530.0,
-      "buyZoneBottom": 197470.0,
-      "targetPrice": 221650.0,
+      "currentPrice": 200500.0,
+      "changePercent": -0.5,
+      "buyZoneTop": 204510.0,
+      "buyZoneBottom": 196490.0,
+      "targetPrice": 220550.0,
       "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 60일선 지지 + 적정 PER + 흑자 기업",
-      "score": 80,
-      "rsi": 44.01,
+      "aiReason": "눌림목 구간 + 볼린저밴드 하단 근접 + 60일선 지지 + 적정 PER + 흑자 기업",
+      "score": 65,
+      "rsi": 45.57,
       "history": [
-        {
-          "time": "11-23",
-          "price": 200500.0,
-          "bb_upper": 209725.34,
-          "bb_lower": 173284.66
-        },
         {
           "time": "11-24",
           "price": 202500.0,
@@ -3196,6 +3010,12 @@
           "price": 201500.0,
           "bb_upper": 217063.68,
           "bb_lower": 194926.32
+        },
+        {
+          "time": "12-21",
+          "price": 200500.0,
+          "bb_upper": 217063.68,
+          "bb_lower": 194926.32
         }
       ],
       "news": [
@@ -3221,373 +3041,565 @@
       "financials": {
         "op_margin": 0.3811,
         "rev_growth": -0.079,
-        "per": 13.266462
+        "per": 13.200624
       },
       "sector": "Healthcare",
-      "rvol": 0.5,
+      "rvol": 0.67,
       "scoreInputs": {
         "bbLower": 194926.31967168182,
-        "ma60": 192481.66666666666,
-        "ma120": 218995.0,
-        "macd": 2413.7788413550297,
-        "signal": 3280.4184515945303,
-        "stochK": 35.661764705882355
+        "ma60": 192650.0,
+        "ma120": 218561.66666666666,
+        "macd": 1800.1894524227246,
+        "signal": 2984.372651760171,
+        "stochK": 31.985294117647058
       },
-      "quoteAsOf": "2026-12-18",
+      "quoteAsOf": "2026-12-21",
       "timezone": "Asia/Seoul",
       "priceBasis": "unadjusted_close",
       "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-18T08:48:03+00:00",
-      "scoreAsOf": "2026-12-18T08:48:03+00:00",
-      "recommendationId": "KR:145020.KQ:2026-12-18T08:48:03+00:00"
+      "generatedAt": "2026-12-21T08:48:03+00:00",
+      "scoreAsOf": "2026-12-21T08:48:03+00:00",
+      "recommendationId": "KR:145020.KQ:2026-12-21T08:48:03+00:00"
     },
     {
-      "id": "096770.KS",
-      "rank": 9,
-      "symbol": "096770",
-      "name": "SK Innovation",
+      "id": "024110.KS",
+      "rank": 8,
+      "symbol": "024110",
+      "name": "IBK",
       "market": "KR",
-      "currentPrice": 92000.0,
-      "changePercent": 0.44,
-      "buyZoneTop": 93840.0,
-      "buyZoneBottom": 90160.0,
-      "targetPrice": 101200.0,
+      "currentPrice": 18150.0,
+      "changePercent": 2.14,
+      "buyZoneTop": 18513.0,
+      "buyZoneBottom": 17787.0,
+      "targetPrice": 19965.0,
       "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + MACD 상승신호 + 적정 PER + 흑자 기업",
-      "score": 75,
-      "rsi": 38.05,
+      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 적정 PER + 흑자 기업",
+      "score": 60,
+      "rsi": 41.19,
       "history": [
         {
-          "time": "11-23",
-          "price": 90800.0,
-          "bb_upper": 142107.9,
-          "bb_lower": 85562.1
-        },
-        {
           "time": "11-24",
-          "price": 92100.0,
-          "bb_upper": 138865.92,
-          "bb_lower": 84164.08
+          "price": 18970.0,
+          "bb_upper": 19589.36,
+          "bb_lower": 18560.64
         },
         {
           "time": "11-25",
-          "price": 90000.0,
-          "bb_upper": 134569.82,
-          "bb_lower": 83490.18
+          "price": 18770.0,
+          "bb_upper": 19593.49,
+          "bb_lower": 18549.51
         },
         {
           "time": "11-26",
-          "price": 92900.0,
-          "bb_upper": 131718.74,
-          "bb_lower": 82651.26
+          "price": 18620.0,
+          "bb_upper": 19599.93,
+          "bb_lower": 18487.07
         },
         {
           "time": "11-27",
-          "price": 96000.0,
-          "bb_upper": 128018.2,
-          "bb_lower": 82961.8
+          "price": 18610.0,
+          "bb_upper": 19569.88,
+          "bb_lower": 18440.12
         },
         {
           "time": "11-30",
-          "price": 97400.0,
-          "bb_upper": 122968.05,
-          "bb_lower": 84611.95
+          "price": 19190.0,
+          "bb_upper": 19582.67,
+          "bb_lower": 18441.33
         },
         {
           "time": "12-01",
-          "price": 98100.0,
-          "bb_upper": 120646.0,
-          "bb_lower": 84834.0
+          "price": 18950.0,
+          "bb_upper": 19583.29,
+          "bb_lower": 18451.71
         },
         {
           "time": "12-02",
-          "price": 96800.0,
-          "bb_upper": 116492.92,
-          "bb_lower": 86297.08
+          "price": 19040.0,
+          "bb_upper": 19587.18,
+          "bb_lower": 18457.82
         },
         {
           "time": "12-03",
-          "price": 99100.0,
-          "bb_upper": 114501.33,
-          "bb_lower": 86778.67
+          "price": 19140.0,
+          "bb_upper": 19538.3,
+          "bb_lower": 18475.7
         },
         {
           "time": "12-04",
-          "price": 95100.0,
-          "bb_upper": 113352.21,
-          "bb_lower": 86497.79
+          "price": 18870.0,
+          "bb_upper": 19458.77,
+          "bb_lower": 18493.23
         },
         {
           "time": "12-07",
-          "price": 96900.0,
-          "bb_upper": 112532.41,
-          "bb_lower": 86337.59
+          "price": 19080.0,
+          "bb_upper": 19463.67,
+          "bb_lower": 18494.33
         },
         {
           "time": "12-08",
-          "price": 99100.0,
-          "bb_upper": 111078.74,
-          "bb_lower": 86731.26
+          "price": 19290.0,
+          "bb_upper": 19493.0,
+          "bb_lower": 18487.0
         },
         {
           "time": "12-09",
-          "price": 99600.0,
-          "bb_upper": 109228.53,
-          "bb_lower": 87481.47
+          "price": 19570.0,
+          "bb_upper": 19583.59,
+          "bb_lower": 18451.41
         },
         {
           "time": "12-10",
-          "price": 98800.0,
-          "bb_upper": 107938.65,
-          "bb_lower": 87911.35
+          "price": 19680.0,
+          "bb_upper": 19690.19,
+          "bb_lower": 18412.81
         },
         {
           "time": "12-11",
-          "price": 94500.0,
-          "bb_upper": 105775.15,
-          "bb_lower": 88604.85
+          "price": 18370.0,
+          "bb_upper": 19720.25,
+          "bb_lower": 18307.75
         },
         {
           "time": "12-14",
-          "price": 94200.0,
-          "bb_upper": 103906.18,
-          "bb_lower": 89203.82
+          "price": 18520.0,
+          "bb_upper": 19713.5,
+          "bb_lower": 18246.5
         },
         {
           "time": "12-15",
-          "price": 92500.0,
-          "bb_upper": 102929.0,
-          "bb_lower": 89131.0
+          "price": 17720.0,
+          "bb_upper": 19826.48,
+          "bb_lower": 17989.52
         },
         {
           "time": "12-16",
-          "price": 90900.0,
-          "bb_upper": 101535.96,
-          "bb_lower": 89214.04
+          "price": 17430.0,
+          "bb_upper": 19944.51,
+          "bb_lower": 17699.49
         },
         {
           "time": "12-17",
-          "price": 91600.0,
-          "bb_upper": 101259.63,
-          "bb_lower": 88820.37
+          "price": 17630.0,
+          "bb_upper": 19965.59,
+          "bb_lower": 17518.41
         },
         {
           "time": "12-18",
-          "price": 92000.0,
-          "bb_upper": 101282.59,
-          "bb_lower": 88557.41
+          "price": 17770.0,
+          "bb_upper": 19959.0,
+          "bb_lower": 17391.0
+        },
+        {
+          "time": "12-21",
+          "price": 18150.0,
+          "bb_upper": 19962.2,
+          "bb_lower": 17374.8
         }
       ],
       "news": [
         {
-          "title": "[ET특징주] SK온 美 ESS 수주 소식에… SK이노베이션 주가 8%↑ - 전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oOWlKMndzbnd2WFh0aElzdUh6NXRHR3lGZVJCQmFiMFp2bGUxX1RGNHJoSll1U0xBLVBQLXRlaGRTbEVELXBESFVlZ0VmQQ?oc=5",
+          "title": "유안타증권 \"기업은행, 3분기 환율 하락 수혜\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SOXpPbGxvRy1hTTJxRFJRdWFSbWRnZ19UMFZRZ0o1NUhGaHlCVTd6N01uOFFyNExjOVVZLTVrOWlYZ1dZc2FDeTdMSTM4WnFxZTVxWHVMM1JjRnfSAWBBVV95cUxObGxzaE53OWYtLW5VV3p1MGpXOGtKaUJLaHhNeGhzUWFsOVV6dElFa3VGQmN5enZGekNheGpfZW52a1B3QWFvZTV1TXJfSjV6NE02Y3hJTjJXQkpleEJSRGc?oc=5",
+          "sentiment": "negative",
+          "publisher": "연합뉴스"
+        },
+        {
+          "title": "급락장 속 ‘고수’는 삼전·닉스 팔고 셀트리온·삼성SDS 담았다 [주식 초고수는 지금] - 서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kdTVVOGE5OXFfamhiOW03TTU2X25VSjU5UktZVHNKbFBiM09qd3JaZ0dmUVRxS2xPOWNJQzlWdG9ocFdIeDdFRFdXYjh2NnAyR2fSAVNBVV95cUxPRVZ0UExLRHVfT3pQaWFFU0g2OTFjWXI1QUU2azg2ZlhYakZLNHdqZDVSY0llaTEwSjVsMlV6VkxLLU45akphN2NFWHJDRmlYeGZvcw?oc=5",
+          "sentiment": "negative",
+          "publisher": "서울경제"
+        },
+        {
+          "title": "기업은행 환율 악재 뚫고 2분기 순익 전망 부합 - 경제타임스",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zTENreXU4aEdmMDAzdnZfOVZXdGZHeU5PYVBtc01ITTFER0FFeEtpdE0zWWhLOF9tSzdHdzZhS2NsQW0tMk80UDdFYm4zYVp2SGxpS1pZb2Y?oc=5",
+          "sentiment": "negative",
+          "publisher": "경제타임스"
+        }
+      ],
+      "financials": {
+        "op_margin": 0.41762,
+        "rev_growth": 0.118,
+        "per": 5.0069294
+      },
+      "sector": "Financial Services",
+      "rvol": 0.49,
+      "scoreInputs": {
+        "bbLower": 17374.80232116985,
+        "ma60": 19248.5,
+        "ma120": 19923.0,
+        "macd": -348.2593871613317,
+        "signal": -240.17255024867913,
+        "stochK": 39.21568627450981
+      },
+      "quoteAsOf": "2026-12-21",
+      "timezone": "Asia/Seoul",
+      "priceBasis": "unadjusted_close",
+      "analysisMethod": "rules_v1",
+      "generatedAt": "2026-12-21T08:48:03+00:00",
+      "scoreAsOf": "2026-12-21T08:48:03+00:00",
+      "recommendationId": "KR:024110.KS:2026-12-21T08:48:03+00:00"
+    },
+    {
+      "id": "138040.KS",
+      "rank": 9,
+      "symbol": "138040",
+      "name": "Meritz Financial",
+      "market": "KR",
+      "currentPrice": 129000.0,
+      "changePercent": 1.98,
+      "buyZoneTop": 131580.0,
+      "buyZoneBottom": 126420.0,
+      "targetPrice": 141900.0,
+      "targetMethod": "reference_close_plus_10_percent",
+      "aiReason": "단기 과매도 + 60일선 지지 + 장기 상승 추세 + 적정 PER + 흑자 기업",
+      "score": 60,
+      "rsi": 43.09,
+      "history": [
+        {
+          "time": "11-24",
+          "price": 123000.0,
+          "bb_upper": 137716.13,
+          "bb_lower": 114963.87
+        },
+        {
+          "time": "11-25",
+          "price": 123800.0,
+          "bb_upper": 137716.15,
+          "bb_lower": 114993.85
+        },
+        {
+          "time": "11-26",
+          "price": 122800.0,
+          "bb_upper": 137132.12,
+          "bb_lower": 114717.88
+        },
+        {
+          "time": "11-27",
+          "price": 124900.0,
+          "bb_upper": 136184.89,
+          "bb_lower": 114835.11
+        },
+        {
+          "time": "11-30",
+          "price": 130100.0,
+          "bb_upper": 136265.36,
+          "bb_lower": 114814.64
+        },
+        {
+          "time": "12-01",
+          "price": 133300.0,
+          "bb_upper": 136759.73,
+          "bb_lower": 114610.27
+        },
+        {
+          "time": "12-02",
+          "price": 135900.0,
+          "bb_upper": 137512.05,
+          "bb_lower": 114227.95
+        },
+        {
+          "time": "12-03",
+          "price": 134800.0,
+          "bb_upper": 137469.32,
+          "bb_lower": 114250.68
+        },
+        {
+          "time": "12-04",
+          "price": 132700.0,
+          "bb_upper": 137553.81,
+          "bb_lower": 114216.19
+        },
+        {
+          "time": "12-07",
+          "price": 128600.0,
+          "bb_upper": 137563.61,
+          "bb_lower": 114216.39
+        },
+        {
+          "time": "12-08",
+          "price": 128300.0,
+          "bb_upper": 137544.54,
+          "bb_lower": 114215.46
+        },
+        {
+          "time": "12-09",
+          "price": 127500.0,
+          "bb_upper": 137347.76,
+          "bb_lower": 114212.24
+        },
+        {
+          "time": "12-10",
+          "price": 126600.0,
+          "bb_upper": 136243.22,
+          "bb_lower": 116716.78
+        },
+        {
+          "time": "12-11",
+          "price": 123500.0,
+          "bb_upper": 135896.31,
+          "bb_lower": 117543.69
+        },
+        {
+          "time": "12-14",
+          "price": 123600.0,
+          "bb_upper": 135787.94,
+          "bb_lower": 117872.06
+        },
+        {
+          "time": "12-15",
+          "price": 118300.0,
+          "bb_upper": 136101.06,
+          "bb_lower": 117278.94
+        },
+        {
+          "time": "12-16",
+          "price": 119100.0,
+          "bb_upper": 136390.05,
+          "bb_lower": 116519.95
+        },
+        {
+          "time": "12-17",
+          "price": 124100.0,
+          "bb_upper": 136376.39,
+          "bb_lower": 116423.61
+        },
+        {
+          "time": "12-18",
+          "price": 126500.0,
+          "bb_upper": 136403.67,
+          "bb_lower": 116456.33
+        },
+        {
+          "time": "12-21",
+          "price": 129000.0,
+          "bb_upper": 136539.35,
+          "bb_lower": 117100.65
+        }
+      ],
+      "news": [
+        {
+          "title": "[MK 골든크로스 돌파종목 : 메리츠금융지주(138040) & 액토즈소프트(052790)] - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kX1I1eDBTT1lLdzBYcXVsOWR4THpvbkxGMV9vZWgyU2ZGNEFlYmZfZWJZd1pxeWVDc0NETm5zZnJoSXdwRjZkbTNhR0p5M1NVVEE?oc=5",
+          "sentiment": "neutral",
+          "publisher": "매일경제 마켓"
+        },
+        {
+          "title": "예탁원 \"미수령주식 찾아주기 캠페인으로 1천425억원 반환\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44dldJUUc4VGpwUUpDMWhiaThWb1I1WjR1U3BRV08xa1dJNTQ1UnR4REdINWV3UWlWalYyRmRnUUJtb19ySlh6QW9PdmJJTU1sc1h4S2VGN2FhYnPSAWBBVV95cUxNeTdxVTdwZEZ5dGxhSV84UUFoV2Q2LXZCRlNJMWEyaU00WU5xOHlWd0pfVHl5Sl9oN0FsaFk0VE1ub1hPUFpJUnRPelMxZ2ExY2lIT081LXc0b05GcVNVdDU?oc=5",
+          "sentiment": "neutral",
+          "publisher": "연합뉴스"
+        },
+        {
+          "title": "ROE 19%, PBR 1.6배…메리츠금융 '역대급 저평가' - 경제타임스",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1cE9Xbkg0M3JvbUQ5UXZobW9QT0hERnIzWmtPV2FtUDk5YWZ2RGg1Mlc1LWxXUkZQQktLRnp1dTdvZ19WR056dFFkT2hDbThQcmhn?oc=5",
+          "sentiment": "neutral",
+          "publisher": "경제타임스"
+        }
+      ],
+      "financials": {
+        "op_margin": 0.47766998,
+        "rev_growth": 0.237,
+        "per": 7.8511233
+      },
+      "sector": "Financial Services",
+      "rvol": 0.62,
+      "scoreInputs": {
+        "bbLower": 117100.65412640703,
+        "ma60": 127551.66666666667,
+        "ma120": 123969.16666666667,
+        "macd": -604.4413622437569,
+        "signal": -511.38935318728954,
+        "stochK": 61.72248803827751
+      },
+      "quoteAsOf": "2026-12-21",
+      "timezone": "Asia/Seoul",
+      "priceBasis": "unadjusted_close",
+      "analysisMethod": "rules_v1",
+      "generatedAt": "2026-12-21T08:48:03+00:00",
+      "scoreAsOf": "2026-12-21T08:48:03+00:00",
+      "recommendationId": "KR:138040.KS:2026-12-21T08:48:03+00:00"
+    },
+    {
+      "id": "316140.KS",
+      "rank": 10,
+      "symbol": "316140",
+      "name": "WooriFinancialGroup",
+      "market": "KR",
+      "currentPrice": 29350.0,
+      "changePercent": 1.38,
+      "buyZoneTop": 29937.0,
+      "buyZoneBottom": 28763.0,
+      "targetPrice": 32285.0,
+      "targetMethod": "reference_close_plus_10_percent",
+      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + 적정 PER + 흑자 기업",
+      "score": 60,
+      "rsi": 38.98,
+      "history": [
+        {
+          "time": "11-24",
+          "price": 31350.0,
+          "bb_upper": 33032.33,
+          "bb_lower": 29582.67
+        },
+        {
+          "time": "11-25",
+          "price": 31400.0,
+          "bb_upper": 32975.01,
+          "bb_lower": 29789.99
+        },
+        {
+          "time": "11-26",
+          "price": 31200.0,
+          "bb_upper": 32974.11,
+          "bb_lower": 29830.89
+        },
+        {
+          "time": "11-27",
+          "price": 31100.0,
+          "bb_upper": 32970.52,
+          "bb_lower": 29864.48
+        },
+        {
+          "time": "11-30",
+          "price": 31200.0,
+          "bb_upper": 32939.77,
+          "bb_lower": 29975.23
+        },
+        {
+          "time": "12-01",
+          "price": 31300.0,
+          "bb_upper": 32867.23,
+          "bb_lower": 30162.77
+        },
+        {
+          "time": "12-02",
+          "price": 31500.0,
+          "bb_upper": 32809.0,
+          "bb_lower": 30336.0
+        },
+        {
+          "time": "12-03",
+          "price": 31850.0,
+          "bb_upper": 32798.36,
+          "bb_lower": 30336.64
+        },
+        {
+          "time": "12-04",
+          "price": 31500.0,
+          "bb_upper": 32801.31,
+          "bb_lower": 30343.69
+        },
+        {
+          "time": "12-07",
+          "price": 31900.0,
+          "bb_upper": 32816.99,
+          "bb_lower": 30428.01
+        },
+        {
+          "time": "12-08",
+          "price": 33250.0,
+          "bb_upper": 33097.97,
+          "bb_lower": 30367.03
+        },
+        {
+          "time": "12-09",
+          "price": 33450.0,
+          "bb_upper": 33390.16,
+          "bb_lower": 30269.84
+        },
+        {
+          "time": "12-10",
+          "price": 32650.0,
+          "bb_upper": 33480.75,
+          "bb_lower": 30289.25
+        },
+        {
+          "time": "12-11",
+          "price": 30750.0,
+          "bb_upper": 33442.42,
+          "bb_lower": 30152.58
+        },
+        {
+          "time": "12-14",
+          "price": 30450.0,
+          "bb_upper": 33317.77,
+          "bb_lower": 30022.23
+        },
+        {
+          "time": "12-15",
+          "price": 28450.0,
+          "bb_upper": 33591.96,
+          "bb_lower": 29333.04
+        },
+        {
+          "time": "12-16",
+          "price": 28900.0,
+          "bb_upper": 33688.79,
+          "bb_lower": 28911.21
+        },
+        {
+          "time": "12-17",
+          "price": 28850.0,
+          "bb_upper": 33770.12,
+          "bb_lower": 28539.88
+        },
+        {
+          "time": "12-18",
+          "price": 28950.0,
+          "bb_upper": 33801.03,
+          "bb_lower": 28238.97
+        },
+        {
+          "time": "12-21",
+          "price": 29350.0,
+          "bb_upper": 33836.07,
+          "bb_lower": 28098.93
+        }
+      ],
+      "news": [
+        {
+          "title": "[ET특징주] 우리금융지주, 1500억원 규모 자사주 매입 · 소각 발표… 주가 8%↑ - 전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BMi1XYUJWcWJwYnRDU3FRTUZYX3pteE0yQkk4RnRkNGRUeVJKeXhRUDB5NEdHRHp0bWdPREJRWmE5M1RIcU9iWjBZRWdjZw?oc=5",
           "sentiment": "neutral",
           "publisher": "전자신문"
         },
         {
-          "title": "흡수 소식에 급등락 SK이노-SKIET 주가…결국 합병 비율로 수렴 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40UG1BS0ZzY0sxSlpXbVZ6aWJab1RRTzdpUGg3TWlsV3Ftd0xxeW9FNUhVSmpXbkFtYWZKUV9VME5MQU9IQ0xkVnlNcjBGbXpwYzY2OFROVUVKcDN4OGFaWWd5Y1Y4M0RYSTdPREFFbk4?oc=5",
+          "title": "[장중수급포착] 우리금융지주, 기관 9일 연속 순매수행진... 주가 +1.59% - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZMXMwZ0RPOC1qYnNWWmwxWUk4N0oxOGp2cTJWQUhFZUd3RlA1OXNYc0JCWkNSNFNJeWdCS0k5TzdnS3U3WXVxZC1vVWhqSmVNMW5PX2ZXd1gxMW9t?oc=5",
           "sentiment": "positive",
-          "publisher": "연합인포맥스"
+          "publisher": "뉴스핌"
         },
         {
-          "title": "SK이노베이션, 증권사 목표가 상향에 강세…2.87% - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81WkcxeFN2dS1KNkpFZ0otblVQSENNQlFvTmpzTF9kcHdvbFd0MHV3UDlUOUxoSURBc0xKcTY2WFJlRkhyeUtNTGJ0SVUzSmRFRkE?oc=5",
+          "title": "삼성전자 등 90개 상장사, 지난달 7.4조 현금배당 결정 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zRXhCNUJHb3NWaW0tbURFQ0lsWjVOMG5HR1VpSzY3VEdZdVNHR0VaSHhzNlVoOUwtaTRpN0hXVEczOVp1QlJ3WDVfUmJRQWhIX2tPNHU4TWpTLWvSAWBBVV95cUxNWlZSZ0JnUnBDbXd4OGVYS3Vtd1ZHMGZLZGtETHNRZno3b3Jhc3pzNE1PcWRzUmctLXhKaHRkdW5xSUQ5ZXhta05tM29tS2kybHZpOXJqMzZQem5xbWZSYjk?oc=5",
           "sentiment": "neutral",
-          "publisher": "매일경제 마켓"
+          "publisher": "연합뉴스"
         }
       ],
       "financials": {
-        "op_margin": 0.08818,
-        "rev_growth": 0.397,
-        "per": 6.9447103
+        "op_margin": 0.39084998,
+        "rev_growth": 0.178,
+        "per": 6.063072
       },
-      "sector": "Energy",
-      "rvol": 0.95,
+      "sector": "Financial Services",
+      "rvol": 0.82,
       "scoreInputs": {
-        "bbLower": 88557.41197972186,
-        "ma60": 121025.0,
-        "ma120": 120600.0,
-        "macd": -5295.020545348496,
-        "signal": -6068.890952940466,
-        "stochK": 25.0
+        "bbLower": 28098.927092382735,
+        "ma60": 31585.833333333332,
+        "ma120": 32214.583333333332,
+        "macd": -659.7696470603296,
+        "signal": -346.3684958553176,
+        "stochK": 27.77777777777778
       },
-      "quoteAsOf": "2026-12-18",
+      "quoteAsOf": "2026-12-21",
       "timezone": "Asia/Seoul",
       "priceBasis": "unadjusted_close",
       "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-18T08:48:03+00:00",
-      "scoreAsOf": "2026-12-18T08:48:03+00:00",
-      "recommendationId": "KR:096770.KS:2026-12-18T08:48:03+00:00"
-    },
-    {
-      "id": "360750.KS",
-      "rank": 10,
-      "symbol": "360750",
-      "name": "TIGER S&P500",
-      "market": "KR",
-      "currentPrice": 23790.0,
-      "changePercent": 1.54,
-      "buyZoneTop": 24266.0,
-      "buyZoneBottom": 23314.0,
-      "targetPrice": 26169.0,
-      "targetMethod": "reference_close_plus_10_percent",
-      "aiReason": "단기 과매도 + 볼린저밴드 하단 근접 + MACD 상승신호 + 거래량 증가",
-      "score": 75,
-      "rsi": 42.7,
-      "history": [
-        {
-          "time": "11-23",
-          "price": 23585.0,
-          "bb_upper": 26023.75,
-          "bb_lower": 23762.25
-        },
-        {
-          "time": "11-24",
-          "price": 24140.0,
-          "bb_upper": 26005.95,
-          "bb_lower": 23671.55
-        },
-        {
-          "time": "11-25",
-          "price": 23805.0,
-          "bb_upper": 25934.13,
-          "bb_lower": 23558.37
-        },
-        {
-          "time": "11-26",
-          "price": 24010.0,
-          "bb_upper": 25831.96,
-          "bb_lower": 23504.04
-        },
-        {
-          "time": "11-27",
-          "price": 24265.0,
-          "bb_upper": 25751.85,
-          "bb_lower": 23479.65
-        },
-        {
-          "time": "11-30",
-          "price": 24185.0,
-          "bb_upper": 25652.84,
-          "bb_lower": 23461.66
-        },
-        {
-          "time": "12-01",
-          "price": 24130.0,
-          "bb_upper": 25602.95,
-          "bb_lower": 23423.55
-        },
-        {
-          "time": "12-02",
-          "price": 24270.0,
-          "bb_upper": 25534.44,
-          "bb_lower": 23411.56
-        },
-        {
-          "time": "12-03",
-          "price": 24240.0,
-          "bb_upper": 25349.43,
-          "bb_lower": 23467.57
-        },
-        {
-          "time": "12-04",
-          "price": 23990.0,
-          "bb_upper": 25314.06,
-          "bb_lower": 23426.44
-        },
-        {
-          "time": "12-07",
-          "price": 23700.0,
-          "bb_upper": 25289.03,
-          "bb_lower": 23346.47
-        },
-        {
-          "time": "12-08",
-          "price": 23740.0,
-          "bb_upper": 25183.61,
-          "bb_lower": 23317.39
-        },
-        {
-          "time": "12-09",
-          "price": 23590.0,
-          "bb_upper": 25082.52,
-          "bb_lower": 23275.48
-        },
-        {
-          "time": "12-10",
-          "price": 23630.0,
-          "bb_upper": 24957.94,
-          "bb_lower": 23263.06
-        },
-        {
-          "time": "12-11",
-          "price": 23095.0,
-          "bb_upper": 24832.38,
-          "bb_lower": 23186.12
-        },
-        {
-          "time": "12-14",
-          "price": 23300.0,
-          "bb_upper": 24701.71,
-          "bb_lower": 23158.29
-        },
-        {
-          "time": "12-15",
-          "price": 23460.0,
-          "bb_upper": 24614.97,
-          "bb_lower": 23135.53
-        },
-        {
-          "time": "12-16",
-          "price": 23220.0,
-          "bb_upper": 24586.7,
-          "bb_lower": 23055.3
-        },
-        {
-          "time": "12-17",
-          "price": 23430.0,
-          "bb_upper": 24505.99,
-          "bb_lower": 23039.01
-        },
-        {
-          "time": "12-18",
-          "price": 23790.0,
-          "bb_upper": 24510.51,
-          "bb_lower": 23046.99
-        }
-      ],
-      "news": [
-        {
-          "title": "미래에셋, 미국 중간선거 이후 주목할 TIGER ETF 소개 - 조세플러스",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IOW85b3BGMFJtemJGVHRSdmFkRkM4STY5WWpmTHJjM0IzNm9sOFhvQlNBRTMybmFTa29YRDgxYU9pdDNQOG4xeFpfSjJlRkZUZmxPb0MtUUHSAVNBVV95cUxQeVowZkotZUdnNUFlbW80QWpITlo3ak1fa08tOHl2QjhvZEoyRzl0NDZ4dEYtZTdXRElJZmM0eHp0UGROUGllMllRbmhFNXcxU2RiOA?oc=5",
-          "sentiment": "neutral",
-          "publisher": "조세플러스"
-        }
-      ],
-      "financials": {
-        "op_margin": null,
-        "rev_growth": null,
-        "per": null
-      },
-      "sector": "기타",
-      "rvol": 1.25,
-      "scoreInputs": {
-        "bbLower": 23046.990224922738,
-        "ma60": 24847.5,
-        "ma120": 25903.416666666668,
-        "macd": -342.45872316430905,
-        "signal": -370.0591333032516,
-        "stochK": 59.523809523809526
-      },
-      "quoteAsOf": "2026-12-18",
-      "timezone": "Asia/Seoul",
-      "priceBasis": "unadjusted_close",
-      "analysisMethod": "rules_v1",
-      "generatedAt": "2026-12-18T08:48:03+00:00",
-      "scoreAsOf": "2026-12-18T08:48:03+00:00",
-      "recommendationId": "KR:360750.KS:2026-12-18T08:48:03+00:00"
+      "generatedAt": "2026-12-21T08:48:03+00:00",
+      "scoreAsOf": "2026-12-21T08:48:03+00:00",
+      "recommendationId": "KR:316140.KS:2026-12-21T08:48:03+00:00"
     }
   ],
   "markets": {
@@ -3607,12 +3619,12 @@
       "freshnessLimitCalendarDays": 4
     },
     "KR": {
-      "generatedAt": "2026-12-18T08:48:03+00:00",
-      "quoteAsOf": "2026-12-18",
+      "generatedAt": "2026-12-21T08:48:03+00:00",
+      "quoteAsOf": "2026-12-21",
       "stale": false,
       "status": "fresh",
       "timezone": "Asia/Seoul",
-      "attemptedAt": "2026-12-18T08:48:03+00:00",
+      "attemptedAt": "2026-12-21T08:48:03+00:00",
       "errorCount": 0,
       "universeError": null,
       "attemptedCount": 100,
@@ -3622,8 +3634,8 @@
       "freshnessLimitCalendarDays": 4
     }
   },
-  "generatedAt": "2026-12-18T23:17:03+00:00",
-  "timestamp": "2026-12-18T23:17:03+00:00",
+  "generatedAt": "2026-12-21T08:48:03+00:00",
+  "timestamp": "2026-12-21T08:48:03+00:00",
   "analysisMethod": "rules_v1",
   "methodology": "규칙 기반 기술·재무 스크리닝. 기준 가격은 예측·수익 보장이 아닙니다.",
   "market_status": {
@@ -3636,25 +3648,25 @@
     },
     "KR": {
       "name": "KOSPI",
-      "current": 5150.48,
-      "change": -0.06,
-      "status": "NEUTRAL",
-      "message": "보합세 ➖"
+      "current": 5290.34,
+      "change": 2.72,
+      "status": "VERY_GOOD",
+      "message": "강한 상승 🔥"
     },
     "VIX": {
       "name": "공포지수",
-      "current": 17.39,
-      "change": -14.67,
+      "current": 17.77,
+      "change": 2.19,
       "status": "NEUTRAL",
       "message": "안정적 😌"
     }
   },
   "dominant_sectors": [
-    "Healthcare",
-    "Financial Services"
+    "Financial Services",
+    "Healthcare"
   ],
   "notification": {
     "title": "DailyPick10 데이터 업데이트",
-    "body": "미국 주식 후보: MAS, PNR"
+    "body": "한국 주식 후보: 041510, 068270"
   }
 }
